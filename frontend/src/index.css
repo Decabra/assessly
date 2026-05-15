@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://rsms.me/inter/inter.css');
+@import url('https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css');
+@import url('https://cdn.tailwindcss.com');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;500&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+* {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'raleway', sans-serif;
+}
+
+.text-underline {
+  font-weight: 500;
+  transition: text-underline-offset 300ms, text-decoration 300ms;
+  text-decoration: underline;
+  text-decoration-color: #f3f4f6;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 10px;
+
+}
+
+.text-underline:hover {
+  text-decoration-color: blue;
+  text-underline-offset: 2px;
+}
+
+.gray {
+  background: #f3f4f6;
+}
+
+.padding {
+  max-width: 73.25rem;
+  margin: auto;
+}
+
+.text-danger{
+  color: #a73205;
+}
+
+.time-picker {
+  width: 380px;
+  height: 40px;
+  color: black;
+  background-color: white;
+}
+
+#root > div > div:nth-child(1) > div.p-4.relative.top-24.padding > form > div > div:nth-child(3) > div > div > div > div > svg{
+  visibility: hidden;
+}
+
+#date{
+  border-radius: 0;
+}
+
+#root > div > div:nth-child(1) > div.p-4.relative.top-24.padding > form > div > div:nth-child(2) > div{
+  border-radius:0;
+  width: 380px;
+  padding: 0;
+}
+
+/* #root > div > div:nth-child(1) > div.p-4.relative.top-24.padding > form > div > div:nth-child(4) > div > div > div > input.react-time-picker__inputGroup__input.react-time-picker__inputGroup__hour{
+  width: 20px !important;
+  height: auto !important;
+  padding: 6px !important;
+  background-color: white !important;
+} */
+
+/* #root > div > div:nth-child(1) > div.p-4.relative.top-24.padding > form > div > div:nth-child(4) > div > div > div > input.react-time-picker__inputGroup__input.react-time-picker__inputGroup__minute{
+  width: 20px !important;
+  height: auto !important;
+  padding: 6px !important;
+  background-color: white !important;
+} */
+
+#root > div > div:nth-child(1) > div.p-4.padding > form > div > div:nth-child(3) > div > div > div > div > svg{
+  visibility: hidden;
+}
+
+#root > div > div:nth-child(1) > div.padding > form > div > div:nth-child(3) > div > div > div > div > svg > path {
+  visibility: hidden;
+}
+.div-visible {
+  display: flex;
+}
+.div-hidden{
+  display: none;
+}
+
+.div-absolute {
+  position:absolute;
+}
+
+input[type='text']:focus { box-shadow: none; }
+input[type='password']:focus { box-shadow: none; }
+
+@media (min-width: 1024px) {
+  .div-hidden {
+    display: flex;
+  }
+
+  .div-visible{
+    display: none;
+  }
+
+}

@@ -1,0 +1,837 @@
+Question,Optional Attachment,Option A,Option B,Option C,Option D,Correct Option,Category,Difficulty Level
+What technology is used to record cryptocurrency transactions?,,Digital wallet,Mining,Blockchain,Token,C,ICT,Easy
+Making a compressed digital archive might produce what type of file format?,,PDF,JPEG,ZIP,MP3,C,ICT,Easy
+"What does the acronym ""CPU"" stand for?",,Central Processing Unit,Computer Power User,Central Processing Utility,Computer Processing Unit,A,ICT,Easy
+In what year was the first iPhone released?,,2003,2007,2010,2013,B,ICT,Easy
+What is the most popular social media platform in the world?,,Facebook,Instagram,TikTok,Twitter,A,ICT,Easy
+What is the primary function of a router?,,To store data,To process data,To transmit data,To protect data,C,ICT,Easy
+What is the name of the programming language used to build Android apps?,,C++,Java,Python,Swift,B,ICT,Easy
+What is the name of the technology that allows computers to understand and process human speech?,,Natural Language Processing (NLP),Speech Recognition,Text-to-Speech (TTS),Voice Recognition,B,ICT,Easy
+True or false: The first computer mouse was made of wood.,,TRUE,FALSE,,,A,ICT,Easy
+What is the name of the technology used to transmit data wirelessly over short distances?,,Bluetooth,NFC,Wi-Fi,ZigBee,A,ICT,Easy
+What is the primary function of a firewall?,,To store data,To process data,To transmit data,To protect data,A,ICT,Easy
+What is the name of the technology used to compress and decompress data for efficient storage and transmission?,,Encryption,File Compression,Packet Switching,Virtualization,B,ICT,Easy
+Which of the following is NOT a type of computer memory?,,Hard Disk Drive (HDD),Random Access Memory (RAM),Read-Only Memory (ROM),Solid State Drive (SSD),D,ICT,Medium
+Which of the following is NOT a type of computer network?,,Local Area Network (LAN),Metropolitan Area Network (MAN),Wide Area Network (WAN),Virtual Area Network (VAN),D,ICT,Medium
+Which of the following is NOT a type of computer file system?,,Extended File System (EFS),File Allocation Table (FAT),New Technology File System (NTFS),Universal File System (UFS),D,ICT,Medium
+Which of the following is NOT a type of computer bus?,,Data Bus,Address Bus,Control Bus,Power Bus,D,ICT,Medium
+Which of the following is NOT a type of computer virus?,,Trojan Horse,Worm,Antivirus,Malware,C,ICT,Medium
+Which of the following is NOT a type of computer port?,,AC,Ethernet,HDMI,USB,A,ICT,Medium
+Which of the following is NOT a type of computer input device?,,Keyboard,Mouse,Monitor,Scanner,C,ICT,Medium
+Which of the following is NOT a type of computer output device?,,Printer,Speaker,Display,CPU,D,ICT,Medium
+Which of the following is NOT a type of computer software?,,System Software,Application Software,Hardware,Programming Software,C,ICT,Medium
+Which of the following is NOT a type of computer programming language?,,C,Java,Windows,Python,C,ICT,Medium
+Which of the following is NOT a layer in the OSI (Open Systems Interconnection) model?,,Physical Layer,Data Link Layer,Network Layer,Application Layer,D,ICT,Hard
+Which of the following is NOT a type of computer cache?,,L1 Cache,L2 Cache,L3 Cache,Virtual Cache,D,ICT,Hard
+Which of the following is NOT a type of computer chip?,,Central Processing Unit (CPU),Graphics Processing Unit (GPU),Sound Processing Unit (SPU),Memory Chip,D,ICT,Hard
+Which of the following is NOT a type of computer algorithm?,,Search Algorithm,Sorting Algorithm,Encryption Algorithm,Power Algorithm,D,ICT,Hard
+Which of the following is NOT a type of computer file extension?,,.doc,.jpg,.abc,.exe,C,ICT,Hard
+Which of the following is NOT a type of computer graphics?,,Audio Graphics,Vector Graphics,3D Graphics,Raster Graphics,A,ICT,Hard
+Which of the following is NOT a type of computer hardware component?,,Keyboard,Processor,Hard Drive,Soundcard,A,ICT,Hard
+Which of the following is NOT a type of computer security threat?,,Power Surge,Phishing,Spam,Ransomware,A,ICT,Hard
+Which of the following is NOT a type of computer storage unit?,,Kilobyte (KB),Gigabyte (GB),Nibble,Terabyte (TB),C,ICT,Hard
+Which of the following is NOT a type of computer system?,,Mainframe,Power,Workstation,Embedded,B,ICT,Hard
+"What is the return value of the following code? [1, 2, 3].map { |x| x ** 2 }",,"[1, 4, 9]","[2, 4, 6]","[3, 6, 9]","[1, 2, 3]",A,Ruby,Easy
+"What is the return value of the following code? [1, 2, 3].select { |x| x.odd? }",,"[1, 3]",[2],"[1, 2, 3]",[],A,Ruby,Easy
+What is the return value of the following code? (1..10).inject(:+),,55,10,45,15,A,Ruby,Easy
+"What is the return value of the following code? ['a', 'b', 'c'].include?('b')",,TRUE,FALSE, 'b',['b'],A,Ruby,Easy
+Which of the following are true about Ruby's symbols?,,Symbols are immutable,Symbols are objects,Symbols have a unique object ID,All of the above,D,Ruby,Easy
+How do you define a class in Ruby?,,class MyClass end,class MyClass { },class MyClass begin end,class MyClass,D,Ruby,Easy
+How do you define a method in Ruby?,,def my_method,function my_method,def my_method(),function my_method(),A,Ruby,Easy
+How do you access the third element of an array in Ruby?,,array[3],array(3),array{3},array 3,A,Ruby,Easy
+How do you create a hash in Ruby?,,"my_hash = { ""key"" => ""value"" }","my_hash = [ ""key"" => ""value"" ]","my_hash = ""key"": ""value""","my_hash = ""key"": ""value"" {}",A,Ruby,Easy
+Ruby is an object oriented general purpose programming language.,,TRUE,FALSE,,,A,Ruby,Easy
+Which of the following languages syntax matches with the Ruby’s syntax?,,Perl,PHP,Java,Jquery,A,Ruby,Easy
+What is the extension used for saving the ruby file?,,.ruby extension,.rb extension,.rrb extension,None of the mentioned,B,Ruby,Easy
+Ruby can be embedded into Hypertext Markup Language(HTML).,,TRUE,FALSE,,,A,Ruby,Easy
+Which of the following datatypes are valid in Ruby?,,Numbers,Boolean,String,All of the mentioned,D,Ruby,Easy
+What will any variable evaluate to if it is of Boolean data type?,,TRUE,Nil,FALSE,Either True or False,D,Ruby,Easy
+Ruby is a case-sensitive language.,,TRUE,FALSE,,,A,Ruby,Easy
+What is the size of an integer data type in ruby?,,-230 to 230,-230 to 2(30-1),-229 to 230,-260 to 261,B,Ruby,Easy
+We use semicolon or parentheses after every print or puts statement.,,TRUE,FALSE,,,B,Ruby,Easy
+Which of the following is the valid string method?,,The .length method,The .upcase method,The .downcase method,The .irreverse method,D,Ruby,Easy
+What is the output of the following?  ruby.reverse,,Error in compilation,ybur,4,Undefined local variable ruby,D,Ruby,Easy
+What will be the output of the following?   Ruby.reverse.upcase,,RUBY,ybuR,YBUR,YBUr,C,Ruby,Easy
+What do we mean by expression substitution?,,Embedding the value of Ruby expression into a string using #{ },Substituting string functions,Storing string value,None of the mentioned,A,Ruby,Easy
+What does %{Learn ruby language} represents?,,“Learn Ruby language”,“%{Learn Ruby language}”,” Learn Ruby language ”,None of the mentioned,A,Ruby,Easy
+What is the output of the given code?   “Ruby”.length #to find the length of given string,,4 to find the length of given string,4,To find the length of given string,Ruby,B,Ruby,Easy
+Why do we use =begin and =end?,,To mark the start and end of multiline comment,To comment multiple lines,To avoid the use of # again and again,All of the mentioned,D,Ruby,Easy
+"Ruby does not support ++ operator, it only supports += operator.",,TRUE,FALSE,,,A,Ruby,Easy
+What does the 1…10 indicate?,,Inclusive range,Exclusive range,Both inclusive and exclusive range,None of the mentioned,B,Ruby,Easy
+How do you check if a number is odd in Ruby?,,number.odd?,number.is_odd?,number % 2 == 1,"number.parity == ""odd""",A,Ruby,Medium
+How do you create an empty array in Ruby?,,[],array(),array{},new array,A,Ruby,Medium
+How do you check if a number is even in Ruby?,,number.even?,number.is_even?,number % 2 == 0,"number.parity == ""even""",A,Ruby,Medium
+Which of the following is supported by Ruby?,,Multiple Programming Paradigms,Dynamic Type System,Automatic Memory Management,All of the Above,D,Ruby,Medium
+It is must for Ruby to use a compiler.,,TRUE,FALSE,,,B,Ruby,Medium
+Ruby can be used for developing internet and intranet applications.,,TRUE,FALSE,,,A,Ruby,Medium
+For getting an input from the user which method is used?,,get,gets.chomp,get-s,chomp,B,Ruby,Medium
+Why is gets not preferred instead of gets.chomp?,,Gets add an extra new line while chomp removes it,Gets remove an extra new line,Chomp erases the value stored in the variable,All of the mentioned,A,Ruby,Medium
+What is the role of ! at the end of the capitalize method?,,It is the syntax for using capitalize method,It modifies the value stored in the variable,It indicates the termination of string,None of the mentioned,B,Ruby,Medium
+A case statement compares the expression specified by case and that specified by when using the === operator and executes the code of the when clause that matches.,,TRUE,FALSE,,,A,Ruby,Medium
+What will the following expression evaluate to?  true || false,,TRUE,FALSE,Error,None of the mentioned,A,Ruby,Medium
+What does the **= assignment operator do?,,Multiplies the value twice,It is used as exponent like 2**3=8,It is the multiplication operator.,None of the mentioned,B,Ruby,Medium
+How do you define a subclass in Ruby?,,With the subclass keyword,By using the < operator,By using the extend keyword,,B,Ruby,Medium
+What is an exception in Ruby?,,A special kind of object that represents an error condition,A way to handle errors that occur during the execution of a program,A method that is called whenever an error occurs,A keyword that is used to handle errors,A,Ruby,Medium
+What does the begin keyword do in a begin..end block in Ruby?,,It marks the beginning of a block of code that may throw an exception,It marks the beginning of a block of code that is to be executed if an exception is thrown,It marks the beginning of a block of code that is to be executed after an exception is thrown,It marks the beginning of a block of code that is to be executed only if no exception is thrown,A,Ruby,Medium
+What does the rescue keyword do in a begin..rescue..end block in Ruby?,,It marks the beginning of a block of code that is to be executed if an exception is thrown,It marks the beginning of a block of code that is to be executed after an exception is thrown,It marks the beginning of a block of code that is to be executed only if no exception is thrown,It marks the beginning of a block of code that is to be executed regardless of whether an exception is thrown,A,Ruby,Medium
+What is the purpose of a module in Ruby?,,To define a new class,To define a set of methods that can be included in multiple classes,To define variables that can be shared across multiple classes,To define constants that can be shared across multiple classes,B,Ruby,Medium
+How do you include a module in a class in Ruby?,,By using the include keyword followed by the name of the module,By using the extend keyword followed by the name of the module,By using the mixin keyword followed by the name of the module,By using the import keyword followed by the name of the module,A,Ruby,Medium
+What is a proc in Ruby?,,A proc is a block of code that can be stored in a variable and passed to a method as an argument.,A proc is a special type of method that can be called multiple times.,A proc is a type of iterator that allows you to loop over a set of elements.,A proc is a type of exception that is raised when an error occurs in a program.,A,Ruby,Medium
+How do you create a proc in Ruby?,,By calling the Proc.new method and passing in a block of code. (Correct answer),By using the proc keyword and passing in a block of code.,By calling the lambda method and passing in a block of code.,By using the -> operator and passing in a block of code.,A,Ruby,Medium
+"What is the return value of the following code? [1, 2, 3].reduce(:+)",,"[1, 2, 3]",6,0,An error is raised,B,Ruby,Hard
+"What is the return value of the following code? [1, 2, 3].reduce { |acc, num| acc + num }",,"[1, 2, 3]",6,0,An error is raised,B,Ruby,Hard
+Can a subclass override a method defined in its superclass?,,"No, a subclass cannot override a method defined in its superclass","Yes, a subclass can override a method defined in its superclass by defining a new method with the same name","Yes, a subclass can override a method defined in its superclass by using the override keyword",,B,Ruby,Hard
+Can a subclass access private methods defined in its superclass?,,"No, a subclass cannot access private methods defined in its superclass","Yes, a subclass can access private methods defined in its superclass","Yes, a subclass can access private methods defined in its superclass if it uses the super keyword",,A,Ruby,Hard
+What is the difference between a class and a module in Ruby?,,"A class can be subclassed, while a module cannot","A module can be included in multiple classes, while a class can only be subclassed once","A class has a constructor (initialize method), while a module does not","A module can only be used to define methods, while a class can be used to define both methods and variables",A,Ruby,Hard
+What is the purpose of the super keyword in Ruby?,,To access the value of a global variable,To call the same method defined in the superclass from within a subclass,To call the initialize method of the superclass from within a subclass,To reference the current instance of a class from within a method,B,Ruby,Hard
+How does Ruby's method lookup path work when a subclass overrides a method defined in its superclass?,,"The subclass's method is called first, and then the superclass's method is called if the subclass's method returns nil","The superclass's method is called first, and then the subclass's method is called if the superclass's method returns nil",The subclass's method completely replaces the superclass's method and is called instead of the superclass's method,"The subclass's method is called first, and then the superclass's method is called if the subclass's method calls super",D,Ruby,Hard
+What is the purpose of the self keyword in Ruby?,,To reference the current instance of a class from within a method,To call the initialize method of the current class,To reference the class itself from within a class definition,,A,Ruby,Hard
+What does the ensure keyword do in a begin..rescue..ensure..end block in Ruby?,,It marks the beginning of a block of code that is to be executed if an exception is thrown,It marks the beginning of a block of code that is to be executed after an exception is thrown,It marks the beginning of a block of code that is to be executed only if no exception is thrown,It marks the beginning of a block of code that is to be executed regardless of whether an exception is thrown,D,Ruby,Hard
+Can a module define class methods in Ruby?,,"No, a module cannot define class methods","Yes, a module can define class methods by using the class keyword","Yes, a module can define class methods by using the self. prefix","Yes, a module can define class methods by using the extend keyword",C,Ruby,Hard
+What is the difference between the include and extend keywords in Ruby?,,"include mixes a module's methods into a class as instance methods, while extend mixes a module's methods into a class as class methods","include mixes a module's methods into a class as class methods, while extend mixes a module's methods into a class as instance methods","include creates a new instance of a module and mixes its methods into a class as instance methods, while extend creates a new instance of a module and mixes its methods into a class as class methods","include creates a new instance of a module and mixes its methods into a class as class methods, while extend creates a new instance of a module and mixes its methods into a class as instance methods",A,Ruby,Hard
+What is the difference between a proc and a lambda in Ruby?,,"A proc is a block of code that can be stored in a variable and passed to a method as an argument, whereas a lambda is a block of code that checks the number of arguments passed to it and returns an error if the wrong number of arguments is passed.","A proc is a block of code that can be stored in a variable and passed to a method as an argument, whereas a lambda is a special type of method that can be called multiple times.","A proc is a type of exception that is raised when an error occurs in a program, whereas a lambda is a block of code that can be stored in a variable and passed to a method as an argument.","A proc is a block of code that can be stored in a variable and passed to a method as an argument, whereas a lambda is a type of iterator that allows you to loop over a set of elements.",A,Ruby,Hard
+What is React?,,A JavaScript library for building user interfaces,A server-side rendering engine,A database management system,A machine learning library,A,React,Easy
+Which of the following is NOT a way to define a React component?,,As a class that extends React.Component,As a function,As a string of HTML code,As an object literal,C,React,Easy
+How can you pass a value from a parent component to a child component in React?,,By using the state property,By using the props property,By using the ref property,By using the context property,B,React,Easy
+What is the virtual DOM in React?,,A virtual representation of the actual DOM that allows React to optimize updates to the actual DOM,A way to store data in memory that is only accessible within a React component,A way to manipulate the styles of DOM elements using JavaScript,A way to bind event handlers to DOM elements in React,A,React,Easy
+What is a higher-order component in React?,,A component that is rendered on top of all other components in the application,A component that wraps another component to add additional functionality,A component that is used to split the rendering of a component into multiple smaller components,A component that is used to abstract state management logic,B,React,Easy
+React.js is a free and open-source front-end .................,,JavaScript library,Bootstrap library,CSS library,None of the Above,A,React,Easy
+React.js was Initially released in ................,,"May 29, 2013","April 29, 2013","June 29, 2013","May 29, 2014",A,React,Easy
+React.js has Written in ................,,JavaScript,Python,Java,Php,A,React,Easy
+............. is used in React.js to increase performance?,,Virtual DOM,Original DOM,Both Original & Virtual DOM,None of the Above,A,React,Easy
+What is Babel?,,A JavaScript transpiler,A JavaScript interpreter,A JavaScript Compiler,None of the above,C,React,Easy
+Which of the following command is used to create a react app?,,install -g create-react-app,npm install create-react-app,npx create-react-app reactapp,None of the Above,C,React,Easy
+A state in React.js is also known is ..............,,A permanent storage.,An Internal storage of the component.,An External storage of the component.,All of the above,B,React,Easy
+In React js what is used to pass data to a component from outside?,,setState,render with arguments,props,PropTypes,C,React,Easy
+What is a react.js in MVC?,,Middleware,Controller,Model,View,D,React,Easy
+React was originally developed by ...............,,Jordan Walke,Rasmus Lerdorf,Miško Hevery,None of the above,A,React,Easy
+.............. helps react for keeping their data unidirectional.,,JSX,Flux,Dom,Props,B,React,Easy
+React merges the object you provide into the current state using setState().,,TRUE,FALSE,,,A,React,Easy
+Arbitrary inputs of components are called ...........,,Ref,Keys,Props,Elements,C,React,Easy
+We can prevent default behavior in React using ............,,revokeDefault(),preventDefault(),avoidDefault(),None of the Above,B,React,Easy
+React is mainly used for building ................,,Database,User interface,Connectivity,Design platform,B,React,Easy
+What is the smallest building block of ReactJS?,,props,elements,components,None of the Above,C,React,Easy
+Which function is used to change the state of react component?,,this.State{},this.setState,this.setChangeState,None of the Above,B,React,Easy
+Which of the following is used to create a class inheritance?,,this,Create,Extends,Inherits,C,React,Easy
+What are the ways to handle data in react.js?,,state & services,state & component,State & props,services & component,C,React,Easy
+Which of the following method is used for the parent class in React.Js?,,self(),this(),Inherits(),super(),D,React,Easy
+React components are saved in ....................... directory.,,js/components,components/js,vendor/components,None of the above,A,React,Easy
+.............. port is the default where the webpack-dev-server will run.,,3030,8080,3306,3000,B,React,Medium
+A valid react component can return only ......... element.,,2,3,1,4,C,React,Medium
+How can you access the state of a component from inside of a member function?,,this.getState(),this.values,this.prototype.stateValue,this.state,B,React,Medium
+Props are __________ into other components.,,Methods,Injected,Both 1 & 2,All of the above,A,React,Medium
+Keys are given to a list of elements in react. These keys should be -,,Do not requires to be unique,Unique in the DOM,Unique among the siblings only,All of the above,C,React,Medium
+Which of the following is the correct data flow sequence of flux concept?,,Dispatcher->Action->Store->View,Action->Dispatcher->View->Store,Action->Dispatcher->Store->View,Action->Store->Dispatcher->View,C,React,Medium
+useLayoutEffect function is used to .................,,complete the update,optimize for all devices,change the layout of the screen,when we need the browser to paint before effectors,D,React,Medium
+How do you pass a prop to a component in React?,,By setting the prop as an attribute on the JSX element,By using the spread operator,By using the this.props object inside the component,All of the above,A,React,Medium
+What is the purpose of the shouldComponentUpdate lifecycle method in React?,,To check if a component should re-render when its props or state change,To initialize the state of a component,To bind event handlers to a component,To set the default props for a component,A,React,Medium
+How do you create a controlled form input in React?,,By setting the value attribute on the input element and handling the onChange event,By setting the defaultValue attribute on the input element and handling the onSubmit event,By setting the value attribute on the input element and handling the onSubmit event,By setting the defaultValue attribute on the input element and handling the onChange event,A,React,Medium
+Can you use state in a functional component?,,"Yes, by using the useState hook","Yes, by using the this.state object","No, functional components cannot have state","No, functional components can only have props",A,React,Medium
+Can you use lifecycle methods in a functional component?,,"Yes, by using the useEffect hook","Yes, by using the useLifecycle hook","No, functional components cannot have lifecycle methods","No, functional components can only have props",A,React,Medium
+How do you pass props to a functional component?,,By setting the props as an attribute on the JSX element,By using the spread operator,By using the this.props object inside the component,By passing the props as an argument to the functional component,D,React,Medium
+What are hooks in React?,,Functions that allow you to use state and lifecycle methods in functional components,Functions that allow you to use state and lifecycle methods in class-based components,A way to optimize the performance of your React components,A replacement for Redux,A,React,Medium
+Can you use hooks in class-based components?,,"Yes, by using the useHook method","Yes, by using the useState and useEffect methods","No, hooks can only be used in functional components","No, hooks are only used for optimization purposes",C,React,Medium
+What is the purpose of the useEffect hook?,,To initialize the state of a component,To perform side effects in a functional component,To bind event handlers to a component,To set the default props for a component,B,React,Medium
+How do you create a custom hook in React?,,By creating a function that starts with the word use and calls other hooks inside it,By creating a function that extends the useHook method,By creating a class that extends the useHook method,By creating a function that returns a hook,A,React,Medium
+How can you handle form submission in React?,,By using the onSubmit event on the form element and preventing the default behavior with event.preventDefault(),By using the onClick event on the submit button and preventing the default behavior with event.preventDefault(),By using the onChange event on the form element and preventing the default behavior with event.preventDefault(),By using the onSubmit event on the form element and returning false from the event handler,A,React,Medium
+How can you reset a form in React?,,By using the reset method on the form element,By using the reset method on the submit button element,By setting the value of each form element to an empty string,By setting the defaultValue of each form element to an empty string,A,React,Medium
+Can you use the value attribute on a select element to set the selected option in a controlled form in React?,,"Yes, by setting the value attribute on the select element and handling the onChange event","Yes, by setting the defaultValue attribute on the select element and handling the onSubmit event","No, you cannot use the value attribute on a select element in a controlled form","No, you cannot use the defaultValue attribute on a select element in a controlled form",A,React,Medium
+Can you use the checked attribute on a checkbox input to set the checked state in a controlled form in React?,,"Yes, by setting the checked attribute on the input element and handling the onChange event","Yes, by setting the defaultChecked attribute on the input element and handling the onSubmit event","No, you cannot use the checked attribute on a checkbox input in a controlled form","No, you cannot use the defaultChecked attribute on a checkbox input in a controlled form",A,React,Medium
+What is the purpose of the useContext hook?,,To provide a way to pass data through the component tree without having to pass props down manually at every level,To add global state to a React app,To optimize the performance of your React components,To bind event handlers to a component,A,React,Hard
+What is the purpose of the useReducer hook?,,To provide a way to manage global state in a React app,To handle complex state transitions in a functional component,To optimize the performance of your React components,To bind event handlers to a component,B,React,Hard
+What is the purpose of the useRef hook?,,To provide a way to access the properties of a DOM element in a functional component,To store a value in a functional component that does not trigger a re-render when it changes,To optimize the performance of your React components,To bind event handlers to a component,B,React,Hard
+What is the purpose of the useMemo hook?,,To memoize values in a functional component so that expensive calculations are only performed when necessary,To store a value in a functional component that does not trigger a re-render when it changes,To optimize the performance of your React components,To bind event handlers to a component,A,React,Hard
+Can you use the useEffect hook to mimic the behavior of the componentDidUpdate lifecycle method in a class-based component?,,"Yes, by using the useEffect hook with an empty array as the second argument","Yes, by using the useEffect hook with the prevProps and prevState arguments","No, useEffect can only be used to mimic the behavior of componentDidMount","No, functional components cannot mimic the behavior of lifecycle methods",B,React,Hard
+Can you use the useEffect hook to mimic the behavior of the componentWillUnmount lifecycle method in a class-based component?,,"Yes, by using the useEffect hook with an empty array as the second argument","Yes, by using the useEffect hook with the prevProps and prevState arguments","No, useEffect can only be used to mimic the behavior of componentDidMount","No, functional components cannot mimic the behavior of lifecycle methods",A,React,Hard
+Can you use the useContext hook inside a functional component to subscribe to context changes?,,"Yes, by using the useContext hook with the useEffect hook","Yes, by using the useContext hook with the useState hook","No, useContext can only be used to retrieve the current context value","No, functional components cannot subscribe to context changes",A,React,Hard
+Can you use the useReducer hook inside a functional component to handle complex state transitions?,,"Yes, by using the useReducer hook with the useState hook","Yes, by using the useReducer hook with the useEffect hook","No, useReducer can only be used to retrieve the current state value","No, functional components cannot handle complex state transitions",A,React,Hard
+How can you conditionally render a component in React?,,By using an if statement inside the render method of a class-based component,By using a ternary operator inside the JSX of a functional or class-based component,By using the switch statement inside the render method of a class-based component,All of the above,D,React,Hard
+What is the purpose of the && operator in conditional rendering in React?,,To check if a condition is true and render the element on the right side if it is,To check if a condition is false and render the element on the left side if it is,To check if a condition is true and render the element on the left side if it is,To check if a condition is false and render the element on the right side if it is,A,React,Hard
+What is the purpose of the ? : operator (ternary operator) in conditional rendering in React?,,"To check if a condition is true and render the element before the : if it is, and the element after the : if it is not","To check if a condition is false and render the element before the : if it is, and the element after the : if it is not","To check if a condition is true and render the element after the : if it is, and the element before the : if it is not","To check if a condition is false and render the element after the : if it is, and the element before the : if it is not",A,React,Hard
+Can you use the && operator and the ternary operator for the same condition in the same JSX element?,,"Yes, by using the && operator inside the ternary operator","Yes, by using the ternary operator inside the && operator","No, you can only use one of these operators for a single condition","No, you cannot use these operators for conditional rendering in the same JSX element",A,React,Hard
+How can you create a controlled form input in React?,,By setting the value attribute on the input element and handling the onChange event,By setting the defaultValue attribute on the input element and handling the onSubmit event,By setting the value attribute on the input element and handling the onSubmit event,By setting the defaultValue attribute on the input element and handling the onChange event,A,React,Hard
+How can you access the values of form elements in a form submit event handler in React?,,By using the event.target.value property,By using the event.currentTarget.value property,By using the event.target.elements property,By using the event.currentTarget.elements property,D,React,Hard
+Can you use the useRef hook to store a reference to a form element in a functional component?,,"Yes, by passing the ref attribute to the form element and storing it in a useRef hook","Yes, by passing the ref attribute to the form element and storing it in a useState hook","No, useRef can only be used to store references to DOM elements","No, functional components cannot store references to form elements",A,React,Hard
+Can you use the form element to validate form input in React?,,"Yes, by using the required attribute on form elements","Yes, by using the pattern attribute on form elements","Yes, by using the minLength and maxLength attributes on form elements",All of the above,D,React,Hard
+What is a higher-order component (HOC) in React?,,A function that takes a component as an argument and returns a new component,A class that extends the React.Component class,A function that returns a JSX element,An object that contains a render method,A,React,Hard
+What is the purpose of a higher-order component (HOC) in React?,,To optimize the performance of your React components,To provide a way to pass data through the component tree without having to pass props down manually at every level,To replace the render method of a class-based component,To abstract common logic that is shared between multiple components into a single place,D,React,Hard
+Can you use a higher-order component (HOC) to wrap a functional component in React?,,"Yes, by passing the functional component as an argument to the HOC","Yes, by returning the functional component from the HOC","No, HOCs can only be used with class-based components","No, HOCs cannot be used with functional components",A,React,Hard
+Who developed Python Programming Language?,,Wick van Rossum,Rasmus Lerdorf,Guido van Rossum,Niene Stom,C,Python,Easy
+Which type of Programming does Python support?,,object-oriented programming,structured programming,functional programming,all of the mentioned,D,Python,Easy
+Is Python case sensitive when dealing with identifiers?,,no,yes,machine dependent,none of the mentioned,B,Python,Easy
+Which of the following is the correct extension of the Python file?,,.python,.pl,.py,.p,C,Python,Easy
+Is Python code compiled or interpreted?,,Python code is both compiled and interpreted,Python code is neither compiled nor interpreted,Python code is only compiled,Python code is only interpreted,A,Python,Easy
+All keywords in Python are in _________,,Capitalized,lower case,UPPER CASE,None of the mentioned,D,Python,Easy
+What will be the value of the following Python expression?    4 + 3 % 5,,7,2,4,1,A,Python,Easy
+Which of the following is used to define a block of code in Python language?,,Indentation,Key,Brackets,All of the mentioned,A,Python,Easy
+Which keyword is used for function in Python language?,,Function, def,Fun,Define,B,Python,Easy
+Which of the following character is used to give single-line comments in Python?,,//,#,!,/*,B,Python,Easy
+What is the correct syntax for defining a function in Python?,,def function_name(),function function_name,function_name(),None of the above,A,Python,Easy
+What is the correct way to call a function in Python?,,function_name,function_name(),call function_name,None of the above,B,Python,Easy
+What is a default argument in a Python function?,,An argument that must be included when calling the function,An argument that is optional when calling the function and has a default value if not specified,An argument that is required when defining the function but optional when calling it,None of the above,B,Python,Easy
+Can you have multiple return statements in a single Python function?,,Yes,No,,,A,Python,Easy
+Can you have a function inside another function in Python?,,Yes,No,,,A,Python,Easy
+What is the purpose of a module in Python?,,To group related code together,To allow a program to interact with the operating system,To enable code reuse,All of the above,D,Python,Easy
+Which of the following statements is true about modules in Python?,,"A module can contain functions, classes, and variables",Modules can be imported and used in other Python programs,Modules can only be used within the program they are defined in,Modules are only used to group related code together,A,Python,Easy
+What is the purpose of a package in Python?,,To allow a program to interact with the operating system,To enable code reuse,To group related modules together,All of the above,C,Python,Easy
+How do you import a module from a package in Python?,,import package.module,import module from package,from package import module,from package.module import *,C,Python,Easy
+What is the purpose of OOP in Python?,,To make code more organized and reusable,To improve the performance of a program,To make code easier to read and understand,All of the above,D,Python,Easy
+What is a class in Python?,,A blueprint for creating objects,A data structure for storing data,A function for performing a specific task,A module for organizing code,A,Python,Easy
+What is an object in Python?,,A blueprint for creating classes,An instance of a class,A function for performing a specific task,A module for organizing code,B,Python,Easy
+What is inheritance in Python?,,The process of creating a new class from an existing class,The process of creating a new object from an existing object,The process of creating a new function from an existing function,The process of creating a new module from an existing module,A,Python,Easy
+What is the purpose of exception handling in Python?,,To handle errors that occur at runtime,To prevent errors from occurring in the first place,To debug code,All of the above,A,Python,Easy
+Which of the following statements is true about exception handling in Python?,,"Exceptions can be raised intentionally using the ""raise"" statement","The ""try-except"" block is used to catch and handle exceptions","The ""finally"" block is always executed, regardless of whether an exception is raised or not",All of the above,D,Python,Easy
+"What is the purpose of the ""else"" block in a ""try-except-else"" block in Python?",,To handle any exceptions that occur,To execute code if an exception is not raised,"To execute cleanup code, regardless of whether an exception is raised or not",None of the above,B,Python,Easy
+Can you nest try-except blocks in Python?,,Yes,No,,,A,Python,Easy
+What is the purpose of file handling in Python?,,To read and write data to and from files,To delete files,To modify the permissions of files,All of the above,A,Python,Easy
+Which of the following statements is true about file handling in Python?,,Files must be opened before they can be read or written to,"The ""with"" statement is used to automatically close files after they are used","The ""r"" mode is used to read a file",All of the above,D,Python,Easy
+How do you open a file in Python in write mode?,,"f = open(""filename.txt"", ""r"")","f = open(""filename.txt"", ""w"")","f = open(""filename.txt"", ""a"")","f = open(""filename.txt"", ""rw"")",B,Python,Easy
+Can you read and write to a file in Python at the same time?,,"Yes, using the ""rw"" mode","Yes, using the ""w+"" mode","No, you can only do one or the other",It depends on the file system,B,Python,Easy
+What is the purpose of a function in Python?,,To group related code together,To perform a specific task,To return a value,All of the above,D,Python,Medium
+How do you define a function in Python?,,def function_name():,function function_name():,function_name():,None of the above,A,Python,Medium
+How do you call a function in Python?,,function_name,function_name(),call function_name,None of the above,B,Python,Medium
+How do you import a specific function from a module in Python?,,import module.function,from module import function,from module.function import *,import function from module,B,Python,Medium
+How do you import multiple functions from a module in Python?,,"import module.function1, module.function2","from module import function1, function2","from module.function1, function2 import *","import function1, function2 from module",B,Python,Medium
+How do you import a module from a package in Python?,,import package.module,from package import module,from package.module import *,import module from package,B,Python,Medium
+Can you import a module from a subpackage in Python?,,"Yes, using the ""import"" statement","Yes, using the ""from"" statement",No,It depends on the module,B,Python,Medium
+Can you import a module from a package using an alias in Python?,,"Yes, using the ""import"" statement","Yes, using the ""from"" statement",No,It depends on the module,A,Python,Medium
+What is a class variable in Python?,,A variable that is shared by all instances of a class,A variable that is defined inside a class method,A variable that is defined outside a class,A variable that is defined in the constructor of a class,A,Python,Medium
+What is an instance variable in Python?,,A variable that is shared by all instances of a class,A variable that is defined inside a class method,A variable that is defined outside a class,A variable that is defined in the constructor of a class,D,Python,Medium
+Can you define a class method in Python?,,"Yes, using the ""def"" keyword","Yes, using the ""@classmethod"" decorator",No,It depends on the class,B,Python,Medium
+Can you define a static method in Python?,,"Yes, using the ""def"" keyword","Yes, using the ""@staticmethod"" decorator",No,It depends on the class,B,Python,Medium
+Can you define a class property in Python?,,"Yes, using the ""def"" keyword","Yes, using the ""@property"" decorator",No,It depends on the class,B,Python,Medium
+How do you raise an exception in Python?,,raise Exception,throw Exception,raise Exception(),throw Exception(),C,Python,Medium
+How do you catch an exception in Python?,,catch Exception,try Exception,try: except Exception:,catch: except Exception:,C,Python,Medium
+"How do you catch multiple exceptions in a single ""except"" block in Python?",,"except (Exception1, Exception2):","except Exception1, Exception2:","except [Exception1, Exception2]:","It is not possible to catch multiple exceptions in a single ""except"" block",A,Python,Medium
+"Can you specify multiple ""except"" blocks to catch different exceptions in Python?",,Yes,No,,,A,Python,Medium
+How do you raise a custom exception in Python?,,raise Exception,throw Exception,raise CustomException(),throw CustomException(),C,Python,Medium
+How do you open a file in Python in append mode?,,"f = open(""filename.txt"", ""r"")","f = open(""filename.txt"", ""w"")","f = open(""filename.txt"", ""a"")","f = open(""filename.txt"", ""rw"")",C,Python,Medium
+How do you read a file line by line in Python?,,for line in f:,f.readlines(),f.readline(),f.read(),C,Python,Medium
+How do you write to a file in Python?,,f.write(data),f.writelines(data),f.writefile(data),f.writetofile(data),A,Python,Medium
+Can you read and write to a file in Python at the same time using the same file object?,,"Yes, using the ""r+"" mode","Yes, using the ""w+"" mode","No, you need to use two separate file objects",It depends on the file system,A,Python,Medium
+How do you close a file in Python?,,f.close(),close(f),f.end(),end(f),A,Python,Medium
+What is a lambda function in Python?,,"A function that is defined using the ""lambda"" keyword","A function that is defined using the ""def"" keyword","A function that is defined using the ""@function"" decorator","A function that is defined using the ""function"" keyword",A,Python,Hard
+Can you specify default arguments for a lambda function in Python?,,Yes,No,,,B,Python,Hard
+Can you specify a variable-length argument for a lambda function in Python?,,Yes,No,,,B,Python,Hard
+Can you specify a return type for a lambda function in Python?,,"Yes, using the ""->"" operator","No, lambda functions do not have a return type","Yes, using the ""return"" keyword","No, lambda functions always return a value",B,Python,Hard
+Can you specify multiple statements in the body of a lambda function in Python?,,Yes,No,,,B,Python,Hard
+How do you read a binary file in Python?,,"f = open(""filename.bin"", ""r"")","f = open(""filename.bin"", ""rb"")","f = open(""filename.bin"", ""rt"")","f = open(""filename.bin"", ""r+b"")",B,Python,Hard
+How do you write to a binary file in Python?,,"f = open(""filename.bin"", ""w"")","f = open(""filename.bin"", ""wb"")","f = open(""filename.bin"", ""wt"")","f = open(""filename.bin"", ""w+b"")",B,Python,Hard
+How do you read and write to a binary file in Python at the same time?,,"f = open(""filename.bin"", ""r+"")","f = open(""filename.bin"", ""r+b"")","f = open(""filename.bin"", ""w+"")","f = open(""filename.bin"", ""w+b"")",B,Python,Hard
+Can you seek to a specific position in a binary file in Python?,,"Yes, using the ""seek"" method","No, you can only read and write from the current position","Yes, using the ""goto"" method","No, you can only read from the beginning of the file",A,Python,Hard
+How do you handle end-of-file (EOF) in Python when reading from a file?,,By using a sentinel value,By catching the EOFError exception,"By checking the return value of the ""read"" method",All of the above,C,Python,Hard
+How do you import a module from a subpackage in Python using an alias?,,import subpackage.module as alias,from subpackage import module as alias,from subpackage.module import * as alias,It is not possible to import a module from a subpackage using an alias,B,Python,Hard
+Can you import a module from a subpackage in Python using a relative import?,,"Yes, using the ""import"" statement","Yes, using the ""from"" statement",No,It depends on the module,B,Python,Hard
+Can you import a module from a package in Python using a relative import?,,"Yes, using the ""import"" statement","Yes, using the ""from"" statement",No,It depends on the module,B,Python,Hard
+"Can you specify a custom search path for imported modules in Python using the ""sys"" module?",,Yes,No,,,A,Python,Hard
+What is polymorphism in Python?,,The ability to override inherited methods,The ability to overload operators,The ability of an object to take on multiple forms,The ability to define methods in multiple classes with the same name,C,Python,Hard
+What is inheritance in Python?,,The ability to override inherited methods,The ability to overload operators,The ability of an object to take on multiple forms,The ability to define methods in multiple classes with the same name,A,Python,Hard
+What is operator overloading in Python?,,The ability to override inherited methods,The ability to overload operators,The ability of an object to take on multiple forms,The ability to define methods in multiple classes with the same name,B,Python,Hard
+Can you define a private method in Python?,,"Yes, using the ""__"" prefix","Yes, using the ""@private"" decorator","No, all methods are public in Python",It depends on the class,A,Python,Hard
+How do you create a custom exception class in Python?,,"By defining a class that inherits from the ""Exception"" class","By defining a class that inherits from the ""BaseException"" class","By defining a class that implements the ""Exception"" interface","By defining a class that implements the ""BaseException"" interface",A,Python,Hard
+How do you catch a specific type of exception in Python?,,"By using a ""catch"" block with the specific exception class","By using a ""try"" block with the specific exception class in the ""except"" clause","By using a ""try"" block with the specific exception class as the argument to the ""raise"" statement",It is not possible to catch a specific type of exception in Python,B,Python,Hard
+Can you catch an exception and re-raise it with a different message in Python?,,"Yes, using the ""raise"" statement","No, you can only re-raise the same exception","Yes, using the ""throw"" statement","No, you cannot modify an exception once it has been raised",A,Python,Hard
+Can you catch an exception and silently ignore it in Python?,,"Yes, using the ""pass"" statement","Yes, using the ""continue"" statement","No, you must handle all exceptions",It depends on the exception,A,Python,Hard
+"Can you define a ""finally"" block in Python?",,Yes,No,,,A,Python,Hard
+Which of the following is true about Swift?,,Swift is an open-source programming language,Swift is used in iOS development,Swift can be compiled as a dynamic framework,All of the above,D,Swift,Easy
+Swift is an open-source programming language developed by?,,Google,Facebook,Apple,IBM,C,Swift,Easy
+"What is the meaning of question mark ""?"" in Swift?",,used in function declaration,used in property declaration,used in loop declaration,used in parameter declaration,B,Swift,Easy
+How can you make a property optional in Swift?,,You have to declare a question mark & in the code to make a property optional,You have to declare a question mark ? in the code to make a property optional,You have to declare a question mark ?? in the code to make a property optional,None of the above,C,Swift,Easy
+Which operator specifies a range between two values a and b (a,,full open range,half close range,full close range,half open range,D,Swift,Easy
+"In Swift4, functions can be categorized in __________ types.",,1,2,3,4,B,Swift,Easy
+A function inside a function is called a nested function in swift?,,TRUE,FALSE,,,A,Swift,Easy
+________________ is a hierarchy of objects that obtain the opportunity to respond to the events.,,Regular Expression,Dictionary,Responder Chain,None of the above,C,Swift,Easy
+Enum is also known as Swift Enumeration.,,Yes,No,Maybe,,A,Swift,Easy
+Constants are declared by using _____ keyword and variables by _______ keyword.,,"var, let","let, let","var, var","let, var",D,Swift,Easy
+Which of the following is not a literals in swift?,,Binary Literals,Quad Literals,Hexadecimal Literals,Decimal Literals,B,Swift,Easy
+Numbers with decimal values or fractional components are called?,,decimal number,nteger number,floating numbers,All of the above,C,Swift,Easy
+Which of the following features of Swift programming language?,,Swift is very easy to learn and precise to use,Automatic memory management,Swift follows Objective-C like syntax,All of the above,D,Swift,Easy
+"In Swift programming language, single-line comments are started with ___________?",,single slashes,double slashes,asterisk,hash,B,Swift,Easy
+_____________ is a process of querying and calling properties,,Lazy Chaining,Swift Chaining,Optional Chaining,All of the above,C,Swift,Easy
+How many types of classes in Inheritance in Swift?,,1,2,3,4,B,Swift,Easy
+How many varieties of collection types in Swift?,,2,3,4,5,A,Swift,Easy
+Which Of The Following Is Incorrect Data Type In SWIFT ?,,UInt,Double,Char,Optional,C,Swift,Easy
+Which Of The Following Is Incorrect Value Type Of The Swift?,,Double,Character,Enum,Class,D,Swift,Easy
+The class which inherits the properties from other class is called child class or sub class.,,TRUE,FALSE,,,A,Swift,Easy
+Which of the following is NOT a basic data type in Swift?,,Int,String,Array,Tuple,C,Swift,Easy
+Which of the following is NOT a numeric data type in Swift?,,Int,UInt,String,Bool,C,Swift,Easy
+Which of the following is NOT a collection data type in Swift?,,Array,Dictionary,Set,Bool,D,Swift,Easy
+Which of the following is NOT a Boolean data type in Swift?,,Bool,String,Int,UInt,B,Swift,Easy
+Which of the following is NOT a value type in Swift?,,String,Int,Bool,Class,D,Swift,Easy
+What is the purpose of optionals in Swift?,,To provide a way to handle missing or unknown data,To add flexibility to variable declarations,To improve performance by avoiding unnecessary type checking,All of the above,A,Swift,Easy
+How do you declare an optional variable in Swift?,,"By using the ""optional"" keyword","By appending a ""?"" to the end of the type name","By using the ""Any"" type",Optionals cannot be declared as variables in Swift,B,Swift,Easy
+How do you access the value of an optional variable in Swift?,,"By using the ""unwrap"" method","By using the ""force unwrap"" operator (!)","By using the ""if let"" or ""guard let"" construct",All of the above,C,Swift,Easy
+What happens if you try to access the value of an optional variable that is nil using the force unwrap operator (!) in Swift?,,The app will crash with a runtime error,The value of the optional will automatically be set to a default value,The value of the optional will be set to an empty string,The value of the optional will be set to 0,A,Swift,Easy
+Which of the following is NOT a valid way to handle an optional in Swift?,,"Using ""if let"" or ""guard let"" to safely unwrap the optional","Using the ""???"" operator to provide a default value","Using the ""!"" operator to force unwrap the optional",All of the above are valid ways to handle optionals in Swift,D,Swift,Easy
+Which of the following is NOT a control flow statement in Swift?,,If statement,Switch statement,For-in loop,Go to statement,D,Swift,Easy
+"What is the difference between a ""for-in"" loop and a ""while"" loop in Swift?",,"A for-in loop is used to iterate over a sequence, while a while loop is used to repeat a block of code as long as a certain condition is true",A for-in loop is faster than a while loop,A for-in loop is more flexible than a while loop,There is no difference between the two types of loops,A,Swift,Easy
+How do you exit a loop prematurely in Swift?,,"By using the ""break"" statement","By using the ""continue"" statement","By using the ""return"" statement",All of the above,A,Swift,Easy
+How do you skip the rest of the current iteration of a loop in Swift and move on to the next one?,,"By using the ""break"" statement","By using the ""continue"" statement","By using the ""return"" statement",All of the above,B,Swift,Easy
+What is the purpose of a function in Swift?,,To perform a specific task,To store data,To control the flow of a program,All of the above,A,Swift,Easy
+How do you define a function in Swift?,,"By using the ""func"" keyword, followed by the function name, and a pair of parentheses","By using the ""function"" keyword, followed by the function name, and a pair of curly braces","By using the ""def"" keyword, followed by the function name, and a pair of square brackets",All of the above,A,Swift,Easy
+Can a function in Swift return a value?,,"Yes, always","No, never","Yes, but only if it is explicitly specified in the function definition","Yes, but only if it is explicitly specified in the function call",C,Swift,Easy
+Can a function in Swift accept parameters?,,"Yes, always","No, never","Yes, but only if it is explicitly specified in the function definition","Yes, but only if it is explicitly specified in the function call",C,Swift,Easy
+Can a function in Swift have a default value for one of its parameters?,,"Yes, always","No, never","Yes, but only if it is the last parameter in the function definition","Yes, but only if it is explicitly specified in the function call",C,Swift,Easy
+What is the main difference between a class and a structure in Swift?,,"Classes are reference types, while structures are value types","Classes can have inheritance, while structures cannot","Structures can have computed properties, while classes cannot",All of the above,D,Swift,Easy
+How do you create an instance of a class in Swift?,,"By using the ""new"" keyword, followed by the class name","By using the ""instance"" keyword, followed by the class name","By using the ""create"" keyword, followed by the class name",By using the class name followed by a pair of parentheses,D,Swift,Easy
+How do you create an instance of a structure in Swift?,,"By using the ""new"" keyword, followed by the structure name","By using the ""instance"" keyword, followed by the structure name","By using the ""create"" keyword, followed by the structure name",By using the structure name followed by a pair of parentheses,D,Swift,Easy
+Can you define a method in a structure in Swift?,,"Yes, always","No, never","Yes, but only if it is a computed property","Yes, but only if it is explicitly specified in the structure definition",A,Swift,Easy
+"Can a class, structure, or enumeration conform to multiple protocols in Swift?",,"Yes, always","No, never","Yes, but only if the protocols do not have any conflicting requirements","Yes, but only if the type explicitly specifies which protocols it conforms to",A,Swift,Easy
+Can a protocol in Swift have associated types?,,"Yes, always","No, never","Yes, but only if the protocol is marked as ""associatedtype""","Yes, but only if the protocol is marked as ""generic""",A,Swift,Easy
+Can a protocol in Swift have default implementations for its methods and properties?,,"Yes, always","No, never","Yes, but only if the protocol is marked as ""extensible""","Yes, but only if the protocol is marked as ""default""",C,Swift,Easy
+How do you indicate that a function in Swift can throw an error?,,"By using the ""throws"" keyword in the function definition","By using the ""try"" keyword in the function definition","By using the ""throw"" keyword in the function definition","By using the ""error"" keyword in the function definition",A,Swift,Easy
+How do you handle an error thrown by a function in Swift?,,"By using the ""try"" keyword and a do-catch block","By using the ""throw"" keyword and a do-catch block","By using the ""throws"" keyword and a do-catch block","By using the ""error"" keyword and a do-catch block",A,Swift,Easy
+How do you throw an error in Swift?,,"By using the ""throw"" keyword and a do-catch block","By using the ""throws"" keyword and a do-catch block","By using the ""try"" keyword and a do-catch block","By using the ""error"" keyword and a do-catch block",A,Swift,Easy
+"What is the maximum value that can be stored in a ""UInt8"" data type in Swift?",,255,256,512,1024,A,Swift,Medium
+"What is the result of the following code in Swift? 
+let x: Int = 5
+let y: Int = 10
+let z: Int = 15
+let array = [x, y, z]
+print(array[1])",,5,10,15,25,B,Swift,Medium
+"What is the result of the following code in Swift?
+let a: Double = 1.5
+let a: Double = 1.5
+let b: Double = 2.5
+let c: Double = 3.5
+let array = [a, b, c]
+print(array.count)",,1,2,3,4,C,Swift,Medium
+"What is the result of the following code in Swift?
+var x: Int? = 5
+var y: Int? = nil
+let z = x ?? y
+print(z)",,5,nil,0,Optional(5),A,Swift,Medium
+"What is the result of the following code in Swift?
+var x: Int? = 5
+if x != nil {
+print(""x has a value of (x!)"")
+} else {
+print(""x is nil"")
+}",,x has a value of 5,x is nil,x has a value of 0,x has a value of Optional(5),A,Swift,Medium
+"What is the result of the following code in Swift?
+var x: Int? = 5
+if let y = x {
+print(""x has a value of (y)"")
+} else {
+print(""x is nil"")
+}",,x has a value of 5,x is nil,x has a value of 0,x has a value of Optional(5),A,Swift,Medium
+"What is the result of the following code in Swift?
+var x: Int? = 5
+guard let y = x else {
+print(""x is nil"")
+return
+}
+print(""x has a value of (y)"")",,x has a value of 5,x is nil,x has a value of 0,x has a value of Optional(5),A,Swift,Medium
+"What is the result of the following code in Swift?
+var x: Int? = 5
+var y: Int? = nil
+let z = x ?? y
+if z != nil {
+print(""z has a value of (z!)"")
+} else {
+print(""z is nil"")
+}",,z has a value of 5,z is nil,z has a value of 0,z has a value of Optional(5),A,Swift,Medium
+"What is the result of the following code in Swift?
+let x = 10
+if x > 5 {
+print(""x is greater than 5"")
+} else if x < 5 {
+print(""x is less than 5"")
+} else {
+print(""x is equal to 5"")
+}",,x is greater than 5,x is less than 5,x is equal to 5,x is not equal to 5,A,Swift,Medium
+"What is the result of the following code in Swift?
+let x = 10
+switch x {
+case 5:
+print(""x is 5"")
+case 10:
+print(""x is 10"")
+case 15:
+print(""x is 15"")
+default:
+print(""x is something else"")
+}",,x is 5,x is 10,x is 15,x is something else,B,Swift,Medium
+"What is the result of the following code in Swift?
+let x = 10
+let y = 20
+if x > 5 && y > 5 {
+print(""x and y are both greater than 5"")
+} else {
+print(""x and/or y are not both greater than 5"")
+}",,x and y are both greater than 5,x and/or y are not both greater than 5,x is not greater than 5,y is not greater than 5,A,Swift,Medium
+"What is the result of the following code in Swift?
+let x = 10
+let y = 20
+if x > 5 || y > 5 {
+print(""x and/or y are greater than 5"")
+} else {
+print(""x and y are not greater than 5"")
+}",,x and/or y are greater than 5,x and y are not greater than 5,x is not greater than 5,y is not greater than 5,A,Swift,Medium
+"What is the result of the following code in Swift?
+let x = 10
+let y = 20
+if !(x > 5) {
+print(""x is not greater than 5"")
+} else {
+print(""x is greater than 5"")
+}",,x is not greater than 5,x is greater than 5,x is not greater than or equal to 5,x is not less than 5,B,Swift,Medium
+"What is the result of the following code in Swift?
+func add(x: Int, y: Int) -> Int {
+return x + y
+}
+print(add(x: 1, y: 2))",,3,4,5,6,A,Swift,Medium
+"What is the result of the following code in Swift?
+func greet(name: String) -> String {
+return ""Hello, (name)!""
+}
+print(greet(name: ""Alice""))",,"Hello, Alice!","Hello, Bob!","Hello, Charlie!","Hello, Dave!",A,Swift,Medium
+"What is the result of the following code in Swift?
+func add(x: Int, y: Int = 5) -> Int {
+return x + y
+}
+print(add(x: 1))",,6,7,8,9,A,Swift,Medium
+"What is the result of the following code in Swift?
+func add(_ x: Int, to y: Int) -> Int {
+return x + y
+}
+print(add(1, to: 2))",,3,4,5,6,A,Swift,Medium
+"What is the result of the following code in Swift?
+func multiply(x: Int, y: Int) -> Int {
+return x * y
+}
+print(multiply(x: 2, y: 3))",,6,7,8,9,A,Swift,Medium
+Can a protocol be adopted by a struct in Swift?,,"No, only classes can adopt protocols","Yes, both classes and structs can adopt protocols","No, only enums can adopt protocols","No, only structs can adopt protocols",B,Swift,Medium
+"Can a protocol be extended in Swift? If so, how?",,"No, protocols cannot be extended","Yes, by using the ""extension"" keyword","Yes, by subclassing the protocol","Yes, by conforming to the protocol in a class",B,Swift,Medium
+Can a protocol have an associated type in Swift?,,"No, protocols cannot have associated types","Yes, but only if the protocol is marked with the ""associatedtype"" keyword","Yes, but only if the protocol is marked with the ""typealias"" keyword","Yes, but only if the protocol is marked with the ""associatedtype"" and ""typealias"" keywords",C,Swift,Medium
+What is an error in Swift?,,A special type of value that indicates that something went wrong,bA problem that occurs at runtime,A condition that prevents a program from running,All of the above,A,Swift,Medium
+What is the keyword used to throw an error in Swift?,,"""throw""","""throws""","""raise""","""exit""",A,Swift,Medium
+What is the keyword used to catch an error in Swift?,,"""catch""","""try""","""rescue""","""handle""",A,Swift,Medium
+"Can errors be ignored in Swift? If so, how?",,"Yes, by using the ""try?"" keyword","Yes, by using the ""ignore"" keyword","Yes, by using the ""try!"" keyword","No, errors cannot be ignored in Swift",C,Swift,Medium
+Can multiple errors be caught in a single catch block in Swift?,,"No, only one error can be caught in a catch block","Yes, multiple errors can be caught in a single catch block by separating them with a comma","Yes, multiple errors can be caught in a single catch block by using the ""catch all"" keyword","Yes, multiple errors can be caught in a single catch block by using the ""multiple catch"" keyword",B,Swift,Medium
+"Can a switch statement match a range of values in Swift? If so, how?",,"No, a switch statement can only match individual values","Yes, by using the ""range"" keyword","Yes, by using the ""..<"" operator","Yes, by using the ""..."" operator",D,Swift,Hard
+"Can a switch statement match a tuple of values in Swift? If so, how?",,"No, a switch statement can only match individual values","Yes, by using the ""tuple"" keyword","Yes, by using the ""match all"" keyword","Yes, by using the ""case"" keyword and separating the values with a comma",D,Swift,Hard
+"Can a switch statement be used to match a pattern in Swift? If so, how?",,"No, a switch statement cannot be used to match patterns","Yes, by using the ""pattern"" keyword","Yes, by using the ""case"" keyword and the ""where"" clause","Yes, by using the ""match"" keyword and the ""where"" clause",C,Swift,Hard
+"Can a switch statement be used to match a regular expression in Swift? If so, how?",,"No, a switch statement cannot be used to match regular expressions","Yes, by using the ""regex"" keyword","Yes, by using the ""case"" keyword and the ""="" operator","Yes, by using the ""match"" keyword and the ""="" operator",C,Swift,Hard
+"Can a switch statement be used to execute a fallthrough in Swift? If so, how?",,"No, a switch statement cannot execute a fallthrough","Yes, by using the ""fallthrough"" keyword","Yes, by using the ""continue"" keyword","Yes, by using the ""break"" keyword",B,Swift,Hard
+What is the correct syntax for declaring a function in Swift?,,func myFunction(),Bfunction myFunction(),def myFunction(),void myFunction(),A,Swift,Hard
+How do you specify the input parameters for a function in Swift?,,"Within the function's parentheses, separated by commas","Within square brackets, separated by commas","Within curly braces, separated by semicolons","Within angle brackets, separated by colons",A,Swift,Hard
+What is the purpose of the return keyword in a function in Swift?,,To exit the function early,To specify the output type of the function,To specify the input type of the function,To specify the value that the function should return,D,Swift,Hard
+How do you specify a default value for a function parameter in Swift?,,By using the default keyword,By assigning a value to the parameter in the function declaration,By using the = operator followed by the default value,By using the ? operator followed by the default value,C,Swift,Hard
+Can a function in Swift return multiple values?,,"Yes, by using the return keyword followed by a tuple","Yes, by using the return keyword followed by an array","No, a function can only return one value",It depends on the function's return type,A,Swift,Hard
+Can a structure in Swift have a mutating method?,,"Yes, a structure can have a mutating method","No, a structure cannot have a mutating method",It depends on the structure's type,It depends on the structure's initialization method,A,Swift,Hard
+Can a class in Swift have a static property or method?,,"Yes, a class can have a static property or method","No, a class cannot have a static property or method",It depends on the class's type,It depends on the class's initialization method,A,Swift,Hard
+Can a class in Swift conform to multiple protocols?,,"Yes, a class can conform to multiple protocols","No, a class can only conform to one protocol",It depends on the class's inheritance hierarchy,It depends on the class's initialization method,A,Swift,Hard
+Can a structure in Swift conform to multiple protocols?,,"Yes, a structure can conform to multiple protocols","No, a structure can only conform to one protocol",It depends on the structure's inheritance hierarchy,It depends on the structure's initialization method,A,Swift,Hard
+Can a protocol in Swift have an associated type?,,"Yes, a protocol can have an associated type","No, a protocol cannot have an associated type",It depends on the protocol's inheritance hierarchy,It depends on the protocol's initialization method,A,Swift,Hard
+Can a protocol in Swift have a where clause in its method requirements?,,"Yes, a protocol can have a where clause in its method requirements","No, a protocol cannot have a where clause in its method requirements",It depends on the protocol's inheritance hierarchy,It depends on the protocol's initialization method,A,Swift,Hard
+Can a protocol in Swift be marked as @objc?,,"Yes, a protocol can be marked as @objc","No, a protocol cannot be marked as @objc",It depends on the protocol's inheritance hierarchy,It depends on the protocol's initialization method,A,Swift,Hard
+This logo is from one of the top multi-product American tech companies in the world that started out with computers. Can you name this brand?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzllNTJhMDkzLTA1MzYtNDQwNC1iNjA1LTQyMTI2Y2NhOTFiNi0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Apple,IBM,Dell,Microsoft,A,Logos,Easy
+You can search for this tech giant's former brand name in their own online invention. What company is this?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzE5NzMzZGQzLTI3NzktNDMxZi1hOGIzLWM0MGRiZDg1NWEwZi0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,AOL,Google,Lycos,Bing,B,Logos,Easy
+A San Francisco-based wearable tech company owns this logo. What are they called?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzJjOGNmNTZkLTFhNzMtNDBkYi04ZjQ1LTZmOTgyODg4Y2E2ZS0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Apple Watch,Samsung Group,Fitbit,Xiaomi,C,Logos,Medium
+This four-colored window-like image is unmistakably the logo of which top tech company?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzk3ODk2MmU2LTE5YWMtNGNmOS1iOWQ0LTBhYTJkNjAwYWEyMS0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Bing,Red Hat Software,NVIDIA,Microsoft,D,Logos,Easy
+Cloud storage is the specialty of this aptly named tech company. Can you identify which one?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2U5ZTE2NjFlLWNhOTYtNDA2NC04MjBmLWExMGE5ZjZkZTAxYS0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,iCloud,Google Drive,Microsoft OneDrive,Dropbox,D,Logos,Easy
+Budget travelers know this tech company all too well. Do you know what it's called?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzBiZWEyMzE5LTI5MTAtNGIyOS05MTg1LTk2N2M0N2NhMzc3NC0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Purple Spoon,Localmind,Airbnb,Feliza Cafe Y Taverna,C,Logos,Medium
+This tech giant started out as a Harvard student's pet project. What's it called now?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2U1YTUyYzBhLWQxMGItNGE1Zi1iNmUyLTJmYjQ4MWQyZDQ4OS0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Twitter,Weibo,Facebook,Friendster,C,Logos,Easy
+"Originally accessed in the U.S. alone, this tech company is now streaming worldwide. Can you name this audiovisual industry player?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2FlZGQ2MmVmLTcwMzctNGYwZi1hYTcxLTdiYzNlNGZmZjgyMi0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Amazon Prime,Hulu,Iflix,Netflix,D,Logos,Easy
+"For monetary transactions, this tech company is one of the most reliable pioneers out there. What's it called?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2M4NWQ2YTU3LTBlMGUtNDJjMy04MjcyLTY1MjllMmUyNmM2Mi0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,PayPal,FastSpring,Skrill,Intuit,A,Logos,Easy
+People in various creative industries are very aware of this logo. Can you name this software company?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzdhNWY4MjE5LWUxMGQtNDllOS1hNjg0LTc3OWYxNjdkZjVjMy0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Blender,Scribus,Adobe,Gimp,C,Logos,Easy
+This tech company specializes in streaming music. Can you name it?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2UxZGVkODJkLWRkYzktNDVmMi1hZjM5LTQ3MzE1MjM0YzcxMi0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Deezer,Tidal,Spotify,Pandora,C,Logos,Easy
+"This tech company pioneered the concept of ""microblogging."" Do you know this one?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2RlODY4ZTMwLWQ5MzMtNDIwOS04MmI0LTgxOWIyOWY5NTZhMi0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Tumblr,Pinterest,Twitter,Plurk,C,Logos,Easy
+"For professional social media connections, you can sign up on this tech company's site. What's it called?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzBkZjExMDg4LTNjZDItNGM2NS1iYTFiLTAyYTFlZmZiYzg4Ni0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Meetup,Opportunity,Bark,LinkedIn,D,Logos,Easy
+"Calls done over the internet, whether for personal or business purposes, can thank this company. What's it called?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzFhMDVlMjNjLTFiZjYtNDkwOC04YmUxLTM5YTM0M2YxZmVkNS0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,ooVoo,WeChat,Skype,Slack,,Logos,Easy
+"Whether internal or external, this company knows hard drives. Can you identify it?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2YyM2YwYzY0LWY3YmEtNGU4NS1iYmM2LTE5MzYxNDFjZTQ5NS0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Seagate,Western Digital,Sandisk,Kingston,A,Logos,Medium
+E-commerce retail experts know this one. Which brand is this?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzE3ZDFmYmI1LTNhMWItNGEzYy1iMDFjLTk4NjkwMzc5ODY1Ny0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Shopify,LemonStand,Lazada,Squarespace,A,Logos,Medium
+Smart travelers look for this logo on hotels to check a lodging's reliability. Which company has this logo?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzgwZjFlMWJhLWMwZTEtNDAyMC05MjVhLWFhM2E0OTNlMzMwYS0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,FlipKey,Orbitz,TripAdvisor,Priceline,C,Logos,Medium
+Their 3D globe-shaped logo was originally 2D when it was introduced in the 1980s. Which company is this?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2I4ZGY5YjAyLWY4ZWYtNDE1Ny1iMGY2LWZiMWQ0YmI0YjAxYi0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Cricket Wireless,T-Mobile,Sprint,AT&T,D,Logos,Medium
+Gamers know this one. This logo shows the initials of which American gaming technology company?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2RmNmUzZGQ1LTVlNjEtNDZkZS1hYzQ0LTVkOTdkZTc4MmQ4NC0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Activision Blizzard,Sega,Ubisoft,Electronic Arts,D,Logos,Easy
+Deals and discounts are the unique selling points of this tech company. Do you know what it's called?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2M5ZGFjNThlLTA4YjYtNGEzNC04ZTU4LTk1MzQ3OTUyYTg5Yy0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Woot,LivingSocial,Groupon,Zulily,C,Logos,Hard
+This tech company is also classified as a transportation network company or TNC. What's it called?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2NkZWZhNWJlLWYxM2MtNGI1Yi1hZmI4LWUyZmM3OTg5YzA5My0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Uber,Curb,Grab,Lyft,A,Logos,Easy
+"According to this electronics company's website, their logo looks like a human face. Do you know what brand this is?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzAwY2ZjMzdjLTc1ZTEtNDk0Zi1hMTIwLTExYjI1YTQ2NDlkOC0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Oppo,Vivo,LG Electronics,Cherry Mobile,C,Logos,Easy
+Computer mouse and webcam users are familiar with this brand. Can you name this company?,https://logos-world.net/wp-content/uploads/2020/11/Logitech-Logo.png,Jabra,Logitech,Plantronics,Polycom,B,Logos,Medium
+"Flip the letter in this logo and you'll get the initial of its founder, Dr. Dre. What's his brand called?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzJhNGQ0MWY3LTdhYzctNGFjZi1iZGIzLWY0YjM1ZTcxZjczMi0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Beats Electronics,Sennheiser,Altec Lansing,Bose,A,Logos,Hard
+Early internet users of the '90s will instantly recognize this one. Can you name this search and web email company?,https://logos-world.net/wp-content/uploads/2020/10/Yahoo-Logo-2009-2013.png,Yahoo,AQL,MSN,AltaVista,A,Logos,Easy
+Its airplane-and-globe logo obviously announces that it's in the business of travel bookings. Can you name this tech company?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzVjNTlmNWNmLWE3ZjUtNGQ0NS05NDZiLTY0MmRiOTlmMDE1MC0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Priceline,Kayak,Expedia,Orbitz,C,Logos,Medium
+"Mobile players of Farmville, Draw Something, and Words with Friends know this one. What company uses this as its logo?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2ZjODFkMDYxLTAzMjQtNDExMy04MGMxLTdlMWFjNThiMmM2Yi0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Nintendo,Scopely,Zynga,Niantic,C,Logos,Medium
+This ghostly outline of a logo is a popular one among young messaging app users. Can you name this company?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzk4MWU4MGQxLWY4MDgtNDc5Zi04OTlkLTQ3MjlmYTAwZTA0ZS0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Snapchat,Line,Viber,WhatsApp,A,Logos,Easy
+Moviegoers who like great audio with the films they watch usually look for this logo. What's this company called?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2JiNzlkYjNlLTk4NjAtNDdlOS04OTIwLWE4NTQ5MGYyOWNmOC0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,RealD,ParkerVision,Dolby,Motorola,C,Logos,Easy
+"Digital media companies are definitely part of the tech industry, like this one. Can you name this entertainment and news-focused platform?",https://logos-world.net/wp-content/uploads/2022/03/BuzzFeed-Logo.png,Vice Media,BuzzFeed,Elite Daily,Upworthy,B,Logos,Easy
+It's the smartphone brand that has its own messaging system now known as BBM. What's this company?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzAwZDU3ODc1LWZmMTAtNGMzNi1iMzc5LTNmMzA2YjY1ZTE5OC0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,BlackBerry,Alcatel,Ericsson,Motorola,A,Logos,Easy
+"This subsidiary company invites customers to ""Broadcast yourself."" Can you name this internet-based brand?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzUyOWUyM2IzLWU1MmItNDBhZi1iNTA1LTQ2ZmZmNzBjODljMy0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Metacafe,9GAG,Vimeo,YouTube,D,Logos,Easy
+Peer-to-peer file-sharing technology is this brand's specialty​ brand. Can you download its name from your brain?,https://download.logo.wine/logo/BitTorrent_(company)/BitTorrent_(company)-Logo.wine.png,Vuze,Deluge,BitTorrent,LimeWire,C,Logos,Easy
+"This tech company's domain is, well, internet domains. Can you name this one?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzM0ZmFiZjA1LTdhZTEtNDJmYi05ZDRiLTUyNjcyZTJlYjAzNy0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,SiteGround,Rackspace,HostGator,GoDaddy,D,Logos,Medium
+"Known mostly as a consumer electronics company, their logo is said to be a flower. What brand is this?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzA4MjU1ZjYxLTg2OTAtNDRmMi04ZWIwLTdhOTZhZGY2OTAzZS0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Nokia,Oppo,Samsung,Huawei,D,Logos,Easy
+"If you can recognize the sine wave and the binary digits in this logo, then you know what company represents it. Can you name this one?",https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcL2Y0YzIwYTMzLTUwZGEtNDk1MS1hMGIzLTk3OGIwMTEyYTBjYi0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Fujitsu,Toshiba,Vaio,Hitachi,C,Logos,Easy
+They specialize in making integrated circuits and semiconductors. What's this very American brand?,https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3BsYXlcLzc2OTIyMzU2LWRjZjctNGZjZS1iZGFiLWQ2MThkYTY4ZTEzOS0xMjEwLTY4MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgyOH0sInRvRm9ybWF0IjoiYXZpZiJ9fQ==,Texas Instruments,Intel,Qualcomm,Infineon,A,Logos,Easy
+"The name of this company usually appears in the logo, and it's been removed here. Can you identify the missing name? ",https://i.pcmag.com/imagery/lineupitems/04yEXOE1bulGKk22ov2b2gH.fit_lim.size_1600x880.v1569507953.jpg,Hewlett Packard,Oculus,Cisco,Arista Networks,C,Logos,Medium
+Guess the company from the logo,"https://img.playbuzz.com/image/upload/ar_1.5,c_pad,f_jpg,b_auto/q_auto:good,f_auto,fl_lossy,w_640,c_limit,dpr_2/cdn/0c3f19bd-1877-4576-8b35-ee4d2826999c/4f9a5137-746e-46bf-b8b2-5a8578632caf.jpg",Pinterest,Playstation,Panasonic,Pixar,A,Logos,Medium
+Guess the company from the logo,"https://img.playbuzz.com/image/upload/ar_1.5,c_pad,f_jpg,b_auto/q_auto:good,f_auto,fl_lossy,w_640,c_limit,dpr_2/cdn/0c3f19bd-1877-4576-8b35-ee4d2826999c/6980523c-fac9-4fa6-8651-3d263380d175.jpg",AOL,Airbnb,Adobe,AMD,C,Logos,Medium
+Guess the company from the logo,"https://img.playbuzz.com/image/upload/ar_1.5,c_pad,f_jpg,b_auto/q_auto:good,f_auto,fl_lossy,w_640,c_limit,dpr_2/cdn/0c3f19bd-1877-4576-8b35-ee4d2826999c/da0d4dca-5a89-4bf6-9258-3c8f92444213.jpg",NVIDIA,Nikon,AMD,Western Digital,A,Logos,Medium
+Guess the company from the logo,"https://img.playbuzz.com/image/upload/ar_1.5,c_pad,f_jpg,b_auto/q_auto:good,f_auto,fl_lossy,w_640,c_limit,dpr_2/cdn/0c3f19bd-1877-4576-8b35-ee4d2826999c/ecd3d1e2-76ff-43d4-b20f-2bd9fa76b45c.jpg",Lycos,Ask Jeeves,Reddit,Android,C,Logos,Hard
+Guess the company from the logo,"https://img.playbuzz.com/image/upload/ar_1.5,c_pad,f_jpg,b_auto/q_auto:good,f_auto,fl_lossy,w_640,c_limit,dpr_2/cdn/0c3f19bd-1877-4576-8b35-ee4d2826999c/b27b8723-1e61-4ae7-82ac-feb2e421b344.jpg",Encarta,Safari,Opera,Wikipedia,D,Logos,Medium
+Guess the company from the logo,"https://img.playbuzz.com/image/upload/ar_1.5,c_pad,f_jpg,b_auto/q_auto:good,f_auto,fl_lossy,w_640,c_limit,dpr_2/cdn/0c3f19bd-1877-4576-8b35-ee4d2826999c/3a74761a-ef96-41a2-8d03-d539216c98c2.jpg",AT&T,Verizon,T-Mobile,Huawei,A,Logos,Hard
+Guess the company from the logo,"https://img.playbuzz.com/image/upload/ar_1.5,c_pad,f_jpg,b_auto/q_auto:good,f_auto,fl_lossy,w_640,c_limit,dpr_2/cdn/0c3f19bd-1877-4576-8b35-ee4d2826999c/ddd2c0f6-2cd4-4a4a-a331-a2f509c2e538.jpg",Mailchimp,Napster,Zynga,Demon Internet,B,Logos,Hard
+Guess the company from the logo,"https://img.playbuzz.com/image/upload/ar_1.5,c_pad,f_jpg,b_auto/q_auto:good,f_auto,fl_lossy,w_640,c_limit,dpr_2/cdn/0c3f19bd-1877-4576-8b35-ee4d2826999c/11cd31e2-9549-483f-b92e-fb970638eb27.jpg",BT,Virgin,AOL,Telsta,C,Logos,Hard
+Guess the company from the logo,"https://img.playbuzz.com/image/upload/ar_1.5,c_pad,f_jpg,b_auto/q_auto:good,f_auto,fl_lossy,w_640,c_limit,dpr_2/cdn/0c3f19bd-1877-4576-8b35-ee4d2826999c/d9af17a1-bb74-4cb6-8cda-6b0afe322cfb.jpg",Athlon,Sun,Kaspersky,Java,D,Logos,Medium
+Guess the company from the logo,https://i.pcmag.com/imagery/lineupitems/04mgRBDPQtxMZxKn0tvKA6F.fit_lim.size_1600x880.v1569507286.jpg,Spotify,Demon Internet,Sprint,Arista Networks,C,Logos,Hard
+Guess the company from the logo,https://i.pcmag.com/imagery/lineupitems/03YjlopHviw1xqvrkMu2o1E.fit_lim.size_1600x880.v1569506054.jpg,Telsta,Xerox,Canon,Lexmark,B,Logos,Hard
+Guess the company from the logo,https://i.pcmag.com/imagery/lineupitems/03eSH4sL2WuP907WxrNdMVu.fit_lim.size_1600x880.v1569507114.jpg,Athlon,Atari,AMD,Arista Networks,B,Logos,Hard
+Guess the company from the logo,https://brandslogos.com/wp-content/uploads/thumbs/asana-logo-vector.svg,Atari,Asana,Athlon,AMD,B,Logos,Medium
+Who is the CEO of Akamai Technologies Inc?,,John S Chen,Tom Berquist,Tom Leighton,Chuck Robbins,C,CEO's of Tech Companies,Hard
+Who is the CEO of Alcatel Lucent SA?,,Michel Combes,Francisco Dsouza,Eric Klinker,Randall L Stephenson,A,CEO's of Tech Companies,Hard
+Who is the CEO of American Online(AOL)?,,Tim Artmsrtong,Jerry Shen,Chuck Robbins,Tim Cook,A,CEO's of Tech Companies,Hard
+Who is the CEO of AT&T?,,Michel Combes,Eric Klinker,Randall L Stephenson,Ken Xie,C,CEO's of Tech Companies,Hard
+Who is the CEO of Ask.com?,,Fujio Mitarai,Doug Leeds,John S Chen,Chuck Robbins,B,CEO's of Tech Companies,Hard
+Who is the CEO of ASUS?,,Jerry Shen,Terry Gou Taiming,Gregg Lowe,Michel Combes,A,CEO's of Tech Companies,Hard
+Who is the CEO of AutoDesk?,,John S Chen,Eric Klinker,Tim Artmsrtong,Carl Bass,D,CEO's of Tech Companies,Hard
+Who is the CEO of Avaya Inc?,,Kevin J Kennedy,Ken Xie,Chuck Robbins,Jerry Shen,A,CEO's of Tech Companies,Hard
+Who is the CEO of Baidu?,,Michel Combes,Randall L Stephenson,Francisco Dsouza,Robin Li,D,CEO's of Tech Companies,Hard
+Who is the CEO of BENQ?,,Tim Artmsrtong,Fujio Mitarai,Terry Gou Taiming,Conway Lee,D,CEO's of Tech Companies,Medium
+Who is the CEO of Bit Torrent?,,Jerry Shen,Eric Klinker,John S Chen,Adam D'Angelo,C,CEO's of Tech Companies,Medium
+Who is the CEO of Blackberry?,,Chuck Robbins,John S Chen,Eric Klinker,Devin Wenig,C,CEO's of Tech Companies,Hard
+Who is the CEO of BroadCom?,,Fujio Mitarai,Scott A McGregor,Minoru Usui,Tim Artmsrtong,C,CEO's of Tech Companies,Hard
+Who is the CEO of BroCade?,,Lyoyd Carney,Michel Combes,Jerry Shen,Eric Klinker,A,CEO's of Tech Companies,Hard
+Who is the CEO of CA Technologies?,,John S Chen,Micheal P Gregorie,Randall L Stephenson,Gregg Lowe,B,CEO's of Tech Companies,Hard
+Who is the CEO of Canonical Group?,,Jane Silber,Tim Artmsrtong,Chuck Robbins,Tom Berquist,A,CEO's of Tech Companies,Hard
+Who is the CEO of Canon Inc?,,Eric Klinker,Gregg Lowe,Fujio Mitarai,Michel Combes,C,CEO's of Tech Companies,Medium
+Who is the CEO of Cisco Systems?,,Jerry Shen,Francisco Dsouza,Chuck Robbins,Minoru Usui,C,CEO's of Tech Companies,Medium
+Who is the CEO of Citrix Systems?,,Mark B Templeton,Terry Gou Taiming,Fujio Mitarai,John S Chen,A,CEO's of Tech Companies,Hard
+Who is the CEO of Cognizant Technologies?,,Ken Xie,Randall L Stephenson,Devin Wenig,Francisco Dsouza,D,CEO's of Tech Companies,Hard
+Who is the CEO of ComCast corp?,,Brian L Roberts,Devin Wenig,Chuck Robbins,Jerry Shen,A,CEO's of Tech Companies,Hard
+Who is the CEO of Corvel Corporation?,,John S  Chen,Tom Berquist,Minoru Usui,Tim Artmsrtong,B,CEO's of Tech Companies,Hard
+Who is the CEO of Dell?,,Chuck Robbins,Michel Combes,Micheal Dell,Minoru Usui,C,CEO's of Tech Companies,Easy
+Who is the CEO of Digg?,,Fujio Mitarai,Randall L Stephenson,Mat Williams,Terry Gou Taiming,C,CEO's of Tech Companies,Hard
+Who is the CEO of DropBox Inc?,,Drew Houston,Jerry Shen,Eric Klinker,Francisco Dsouza,A,CEO's of Tech Companies,Medium
+Who is the CEO of eBay Inc?,,Gregg Lowe,Devin Wenig,John S Chen,Michel Combes,B,CEO's of Tech Companies,Medium
+Who is the CEO of EA inc?,,Eric Klinker,Tim Artmsrtong,Kalyan Krishnamurthy,Andrew Wilson,D,CEO's of Tech Companies,Medium
+Who is the CEO of EMC Corporation?,,John S Chen,Fujio Mitarai,Tom Berquist,Joseph M Tucci,D,CEO's of Tech Companies,Hard
+Who is the CEO of Sieko Epson Corp?,,Ken Xie,Eric Klinker,Minoru Usui,Chuck Robbins,C,CEO's of Tech Companies,Hard
+Who is the CEO of Flipkart?,,Sundar Pichai,Kalyan Krishnamurthy,Satya Nadella,Minoru Usui,B,CEO's of Tech Companies,Hard
+Who is the CEO of Foursquare?,,Adam D'Angelo,Fujio Mitarai,Dennis Crowley,Devin Wenig,C,CEO's of Tech Companies,Hard
+Who is the CEO of Fortinet Inc?,,Ken Xie,Francisco Dsouza,John S Chen,Eric Klinker,A,CEO's of Tech Companies,Hard
+Who is the CEO of Foxconn?,,Michel Combes,Jerry Shen,Terry Gou Taiming,Tom Berquist,C,CEO's of Tech Companies,Hard
+Who is the CEO of Freescale Semiconductors?,,Randall L Stephenson,John S Chen,Satya Nadella,Gregg Lowe,D,CEO's of Tech Companies,Hard
+Who is the CEO of Free Software Foundation?,,Jerry Shen,Chuck Robbins,Richard Stallman,Fujio Mitarai,C,CEO's of Tech Companies,Hard
+Who is the CEO of Apple?,,Tim Cook,Mark Zuckerberg,Sundar Pichai,Satya Nadella,A,CEO's of Tech Companies,Easy
+Who is the CEO of Microsoft?,,Tim Cook,Mark Zuckerberg,Sundar Pichai,Satya Nadella,D,CEO's of Tech Companies,Easy
+Who is the CEO of Google?,,Tim Cook,Mark Zuckerberg,Sundar Pichai,Satya Nadella,C,CEO's of Tech Companies,Easy
+Who is the CEO of Facebook?,,Tim Cook,Mark Zuckerberg,Sundar Pichai,Satya Nadella,B,CEO's of Tech Companies,Easy
+Who is the CEO of Teradata?,,Tim Cook,Steve McMillan,Michel Combes,Tim Artmsrtong,B,CEO's of Tech Companies,Medium
+Who is the CEO of IBM (International Business Machines),,Sunil Mittal,Arvind Krishna,Bill Gates,Thomas J Watson,C,CEO's of Tech Companies,Medium
+Who is the CEO of Mozilla?,,Gregg Lowe,Chris Beard ,Tom Berquist,Francisco Dsouza,B,CEO's of Tech Companies,Medium
+Who is the CEO of Oracle Corporation?,,Larry Ellison,Ursula M. Burns,Safra Catz,Jerry Shen,C,CEO's of Tech Companies,Hard
+Who is the CEO of Quora?,,Adam D'Angelo,Tom Berquist,Randall L Stephenson,Tim Artmsrtong,A,CEO's of Tech Companies,Medium
+Who is the CEO of Red Hat Software?,,Matt Hicks,Steve McMillan,Adam D'Angelo,Jerry Shen,A,CEO's of Tech Companies,Hard
+Who is the CEO of Slack Technologies?,,Adam D'Angelo,Ken Xie,Stewart Butterfield,Mark B Templeton,C,CEO's of Tech Companies,Medium
+Who is the CEO of NetSol?,,Wahaj Siraj,Salim Ghauri,Usman Gul,Aamir Ibrahim,B,CEO's of Tech Companies,Easy
+Who is the CEO of Systems Limited?,,Asif Peer,Wahaj Siraj,Aamir Ibrahim,Zia Imran,A,CEO's of Tech Companies,Easy
+Who is the CEO of United Sol?,,Imran Aftab,Wahaj Siraj,Zeeshan Khalid,Salim Ghauri,C,CEO's of Tech Companies,Medium
+Who is the CEO of 10Pearls?,,Imran Aftab,Asif Peer,Wahaj Siraj,Salim Ghauri,A,CEO's of Tech Companies,Medium
+Who is the CEO of Ovex Technologies?,,Asif Peer,Faisal Khan,Wahaj Siraj,Imran Aftab,B,CEO's of Tech Companies,Hard
+Who is the CEO of Cubix Global Inc.?,,Salim Ghauri,Faisal Khan,Salman Lakhani,Imran Aftab,C,CEO's of Tech Companies,Medium
+Who is the CEO of Nayatel?,,Wahaj Siraj,Asif Peer,Salman Lakhani,Zia Imran,A,CEO's of Tech Companies,Medium
+Who is the CEO of Folio3?,,Imran Aftab,Salman Lakhani,Zia Imran,Adnan Lawai,D,CEO's of Tech Companies,Hard
+Who is the CEO of Techlogix?,,Salman Akhtar,Salman Lakhani,Imran Aftab,Zia Imran,A,CEO's of Tech Companies,Hard
+RAM is placed on,,Hard Disk,Extension board,Motherboard,USB,C,ICT,Easy
+"Given below are two statements
+
+Statement I: Cache memory is faster than random access memory Statement I: Cache memory is faster than random access memory
+Statement II: Random access memory is closer to the processor than cache memory
+
+In light of the above statements, choose the most appropriate answer from the options given below",,Both Statement I and Statement II are correct,Both Statement I and Statement II are incorrect,Statement I is correct but Statement II is incorrect,Statement I is incorrect but Statement II is correct,C,ICT,Medium
+Which one of the following is NOT a web browser?,,Firefox,Facebook,Chrome,Safari,B,ICT,Easy
+URL stands for,,Universal Resource Location,Universal Response Locator,Unified Response Location,Uniform Resource Locator,D,ICT,Easy
+"Given below are two statements
+
+Statement I: The use of ICT in organizing teaching-learning programmes in the universities has the potential to optimise the learning outcomes
+Statement II: Formative assessment provides support to enhancing the quality of teaching-learning sessions
+
+In light of the above statements, choose the most appropriate answer from the options given below",,Both Statement I and Statement II are correct,Both Statement I and Statement II are incorrect,Statement I is correct but Statement II is incorrect,Statement I is incorrect but Statement II is correct,A,ICT,Hard
+Select the option that includes file formats suitable for distributing sound files across the internet.,,"Wmv,mp4,wma,mp3","Avi,midi,wav,mp3","Avi,mov,wmv,mp3","Midi,wav,wma,mp3",D,ICT,Medium
+"Which of the following statements is/are correct?
+
+a. For the sequence of integers represented in binary as 00111, 01001, 01011, P…. the next integer P would be represented as 01101
+b. A byte is a binary number consisting of exactly 8 bits
+
+Choose the correct option:",,(a) only,(b) only,Both (a) and (b),Neither (a) and (b),C,ICT,Medium
+Which of the following is a type of malware intentionally inserted into a software system that will set off a malicious function when specified conditions are met?,,Worm,Trojan,Spyware,Logic Bomb,D,ICT,Medium
+"Which of the following statements(s) is/are true in respect of wireless technology?
+
+P: Bluetooth is a wireless technology which can be used to connect a headset to a mobile phone.
+Q: Bluetooth is a long-range wireless technology and is a low cost means of data transfer.",,P only,Q only,Both P and Q,Neither P or Q,A,ICT,Easy
+SMTP is an acronym for:,,Simple Mail Transport Protocol,Simple Mail Terminal Protocol,Simple Mail Transfer Protocol,Simple Mail Transition Protocol,C,ICT,Easy
+In computer terminology which of following describe device drivers,,Hardware that allows interaction between peripheral device and the operating system.,Software that allow the user to control the operating system,Software that allows interaction between peripheral device and the operating system.,Software that allow the user to control the operating system,C,ICT,Medium
+Which one of the following would not be considered as a form of secondary storage?,,Floppy Disk,Optical Disk,RAM,Flash Drive,C,ICT,Easy
+What does the acronym WAN stand for?,,Widest Area Network,Wild Area Network,Wide Area Networking,Wide Area Network,D,ICT,Easy
+FTP is an acronym for–,,File Transaction Protocol,File Truncation Protocol,File Translation Protocol,File Transfer Protocol,D,ICT,Easy
+Bluetooth is a type of radio wave information transmission system that is good for about ____________,,30 feet,30 yards,30 miles,300 miles,A,ICT,Easy
+"A new Laptop has been produced that weighs less, is smaller and uses less power than previous Laptop models. Which of the following technologies has been used to accomplish this ?",,Universal Serial Bus Mouse,Faster Random Access Memory,Blu Ray Drive,Solid State Hard Drive,D,ICT,Medium
+Which of the following domains is used for – profit businesses?,,.net,.edu,.com,.org,C,ICT,Medium
+The data storage hierarchy consists of:,,"Bits, bytes, fields, records, files and databases","Bits, bytes, records, fields, files and databases","Bits, bytes, fields, files, records and databases","Bytes, bits, fields, records, files and databases",A,ICT,Medium
+What is the name of a web page address?,,Directory,Protocol,URL,Domain,C,ICT,Medium
+Which one of the following is not. the same as the other three ?,,MAC address,Hardware address,Physical address,IP address,D,ICT,Easy
+A Compiler is software which converts,,Characters to bits.,High level language to machine language.,Machine language to high level language,Words to bits,B,ICT,Easy
+Virtual memory,,an extremely large main memory.,an extremely large secondary memory.,an illusion of extremely large main memory,a type of memory used in super computers.,C,ICT,Medium
+Which one of the following is correct ?,,(17)10 = (17)16,(17)10 = (17)8,(17)10 = (10111)2,(17)10 = (10001)2,D,ICT,Medium
+_______ is a protocol used by e-mail clients to download e-mails to your computer.,,TCP,FTP,SMTP,POP,D,ICT,Medium
+Minimum number of bits required to store any 3 digit decimal number is equal to,,3,5,8,10,D,ICT,Hard
+POP3 and IMAP are e-mail accounts in which,,One automatically gets one’s mail everyday,One has to be connected to the server to read or write one’s mail,One only has to be connected to the server to send and receive email,One does not need any telephone lines,C,ICT,Hard
+bit stands for,,binary information term,binary digit,binary tree,bivariate theory,B,ICT,Easy
+‘Micro Processing’is made for:,,Computer,Digital System,Calculator,Electronic Goods,B,ICT,Hard
+“Dpi” stands for:,,Dots per inch,Digits per unit,Dots pixel inch,Diagrams per inch,A,ICT,Medium
+"In web search, finding a large number of documents with very little relevant information is termed:",,poor recall,web crawl,poor precision rate,poor web response,B,ICT,Medium
+The concept of connect intelligence is derived from:,,virtual reality,fuzzy logic,Bluetooth technology,value added networks,D,ICT,Hard
+Use of an ordinary telephone as an Internet appliance is called:,,voice net,voice telephone,voice line,voice portal,C,ICT,Medium
+Video transmission over the Internet that looks like delayed live casting is called:,,virtual video,direct broadcast,video shift,real-time video,D,ICT,Medium
+Ruby is designed by?,,Yukihiro Matsumoto,Guido van Rossum,Tim Berners-Lee,Brendan Eich,A,Ruby,Easy
+Ruby was written in?,,C,C++,Java,Objective C,A,Ruby,Easy
+Which of the following statement is not a feature of ruby?,,Ruby is interpreted programming language.,Ruby can be used to write Common Gateway Interface (CGI) scripts.,Ruby can be embedded into Hypertext Markup Language (HTML).,Ruby can not be connected to Database.,D,Ruby,Medium
+Which of the following is not a Reserved Words in Ruby?,,begin,ensure,retry,pass,D,Ruby,Medium
+Reserved word can not be used as?,,constant,variable names,Both A and B,None of the above,C,Ruby,Easy
+Which statement is used to declares code to be called before the program is run?,,Start,Begin,Here,End,B,Ruby,Easy
+Which of the following is supported by Ruby?,,Dynamic Type System,Multiple Programming Paradigms,Automatic Memory Management,All of the above,D,Ruby,Medium
+What is a controller?,,An array uses indices and a hash uses “keys”,It’s a test that simulates a browser accessing our application,"When the order matters, use an array",A controller is a container for a group of web pages,D,Ruby,Easy
+How to include all stylesheet files?,,<%= javascript_include_tag :defaults %>,<%= stylesheet_link_tag :all %>,<%= link_to … %>,None of the above,B,Ruby,Easy
+"What is the output of the given code?
+
+my_string=Ruby
+puts(my_string)",,Ruby,Nil,Error,None of the mentioned,C,Ruby,Medium
+In ruby how do you check if a variable is defined as in the script or not,,instance,defined?,defined,local,B,Ruby,Easy
+A controller integrates the model with the view using __________ methods,,model,private,action,public,D,Ruby,Medium
+The _________ method is used o create an Active Record object that is saved in the database table,,new,create,connection,update,B,Ruby,Easy
+The request parameters are available to the controller action with the ________ method,,action,render,params,partial,C,Ruby,Easy
+"What does the following code return?
+
+def test_lambda
+  lambda { return ""test"" }.call
+  test_lambda
+end
+
+def test_proc
+  Proc.new { return ""test"" }.call
+  test_proc
+end
+
+puts test_lambda
+puts test_proc",,"test
+test_lambda","test
+test","test_lambda
+test","test_lambda
+test_proc",B,Ruby,Medium
+"What does the following code output?
+
+class A
+  def initialize
+    @var = ""A class variable""
+  end
+end
+
+class B < A
+  def initialize
+    @var = ""B class variable""
+  end
+end
+
+b = B.new
+puts b.instance_variable_get(""@var"")",,A class variable,B class variable,nil,an error is raised,B,Ruby,Medium
+"What does the following code output?
+
+class A
+  @@class_var = 0
+
+  def self.class_var
+    @@class_var
+  end
+
+  def self.class_var=(val)
+    @@class_var = val
+  end
+end
+
+class B < A
+end
+
+A.class_var = 1
+puts B.class_var",,1,0,an error is raised,undefined method error,A,Ruby,Medium
+"What does the following code output?
+
+class A
+  def self.class_method
+    puts ""A class method""
+  end
+
+  def instance_method
+    puts ""A instance method""
+  end
+end
+
+class B < A
+  def self.class_method
+    super
+    puts ""B class method""
+  end
+
+  def instance_method
+    super
+    puts ""B instance method""
+  end
+end
+
+B.class_method
+b = B.new
+b.instance_method",,"A class method
+B class method
+A instance method
+B instance method","B class method
+B instance method","A class method
+A instance method","B class method
+A instance method
+B instance method",A,Ruby,Hard
+"What does the following code output?
+
+class A
+  def self.class_method
+    puts ""A class method""
+  end
+
+  def instance_method
+    self.class.class_method
+    puts ""A instance method""
+  end
+end
+
+class B < A
+  def self.class_method
+    puts ""B class method""
+  end
+end
+
+b = B.new
+b.instance_method",,"A class method
+A instance method","B class method
+A instance method","A class method
+B instance method","B class method
+B instance method",B,Ruby,Hard
+Which method is used to invoke a function when a component is about to update?,,componentDidUpdate,componentWillUpdate,getSnapshotBeforeUpdate,shouldComponentUpdate,C,React,Medium
+What is the correct way to access the state inside a functional component?,,this.state,props.state,state,context.state,C,React,Medium
+Which of the following lifecycle methods is invoked before a component is removed from the DOM?,,componentWillUnmount,componentWillUpdate,componentDidUpdate,componentWillMount,A,React,Medium
+What is the correct way to define a default prop in a component?,,props = { defaultProp: value },defaultProps = { prop: value },defaultProp = { prop: value },props.default = { prop: value },B,React,Medium
+How do you pass a prop to a component in JSX?,,<Component prop={value}>,<Component prop=value>,<Component ={value}>,<Component: value>,A,React,Medium
+A class component must include the _______ statement,,extends React.Component,extends React,extends Component,extends React.Component.All,A,React,Medium
+In ES6 – Why arrow functions are used?,,To access pointer variable,To access variable of a class,Both A. and B.,Write shorter function syntax,D,React,Medium
+Can components be passed as props?,,Yes,No,,,A,React,Medium
+What is Reconciliation?,,The process through which React deletes the DOM.,The process through which React updates and deletes the component.,It is a process to set the state.,The process through which React updates the DOM.,D,React,Hard
+Which are the correct phases of component lifecycle?,,Mounting: getDerivedStateFromProps(); Updating: componentWillUnmount(); Unmounting: shouldComponentUpdate(),Mounting: componentWillUnmount(); Updating: render(); Unmounting: setState(),Mounting: componentDidMount(); Updating: componentDidUpdate(); Unmounting: componentWillUnmount(),Mounting: constructor(); Updating: getDerivedStateFromProps(); Unmounting: render(),C,React,Medium
+Controlled Component vs Uncontrolled Component,,Controlled Components: every state mutation will have an associated handler function; Uncontrolled Components: store their own states internally,Controlled Components: store their own states internally; Uncontrolled Components: every state mutation will have an associated handler function,Controlled Components: A component who is so good at controlling itself; Uncontrolled Components: A component who has no idea how to control itself,Controlled Components: every state mutation does not have an associated handler function; Uncontrolled Components: does not store their own states internal,A,React,Medium
+What is the “key” prop?,,“Key” prop is just there to look pretty and there is no benefit whatsoever.,"""Key” prop is a way for React to identify a newly added item in a list and compare during the “diffing” algorithm.",It is one of the attributes in HTML.,All I know is that it is NOT commonly used in array.,B,React,Medium
+What is the maximum length of a Python identifier?,,16,32,64,None of these above,D,Python,Medium
+"What will be the output of the following code snippet?
+
+a = [1, 2, 3]
+a = tuple(a)
+a[0] = 2
+print(a)",,"[2, 2, 3]","(2, 2, 3)","(1, 2, 3)",Error,D,Python,Hard
+"What will be the output of the following code snippet?
+
+count = 0
+while(True):
+  if count % 3 == 0:
+    print(count, end = "" "")
+  if(count > 15):
+    break;
+  count += 1",,0 1 2 ..... 15,Infinite Loop,0 3 6 9 12 15,0 3 6 9 12,C,Python,Medium
+Which of the following concepts is not a part of Python?,,Pointers,Loops,Dynamic Typing,All of the above,A,Python,Easy
+"What will be the output of the following code snippet?
+
+def solve(a, b):
+return b if a == 0 else solve(b % a, a)
+print(solve(20, 50))",,10,20,50,1,A,Python,Medium
+"What will be the output of the following code snippet?
+
+def func():
+  global value
+  value = ""Local""
+
+value = ""Global""
+func()
+print(value)",,Local,Global,None,Can not be predicted,A,Python,Medium
+"What will be the output of the following code snippet?
+
+def thrive(n):
+  if n % 15 == 0:
+    print(""thrive"", end = “ ”)
+  elif n % 3 != 0 and n % 5 != 0:
+    print(""neither"", end = “ ”)
+  elif n % 3 == 0:
+    print(""three"", end = “ ”)
+  elif n % 5 == 0:
+    print(""five"", end = “ ”)
+
+thrive(35)
+thrive(56)
+thrive(15)
+thrive(39)",,five neither thrive three,five neither three thrive,three three three three,five neither five neither,A,Python,Hard
+"Which of the following data types is shown below?
+
+L = [2, 54, 'javatpoint', 5]
+
+What will be the output of this statement?",,Dictionary,Tuple,List,Stack,C,Python,Medium
+"Study the following statement
+
+z = {""x"":0, ""y"":1}
+
+Which of the following is the correct statement?",,x dictionary z is created,x and y are the keys of dictionary z,0 and 1 are the values of dictionary z,All of the above,D,Python,Medium
+"What will be the output of the following Python code?
+
+class tester:
+  def __init__(self, id):
+    self.id = str(id)
+    id=""224""
+
+>>>temp = tester(12)
+>>>print(temp.id)",,12,224,None,Error,A,Python,Medium
+"What will be the output of the following Python program?
+
+def foo(x):
+  x[0] = ['def']
+  x[1] = ['abc']
+  return id(x)
+
+q = ['abc', 'def']
+print(id(q) == foo(q))",,Error,None,FALSE,TRUE,D,Python,Medium
+"What will be the value of ‘result’ in following Python program?
+
+list1 = [1,2,3,4]
+list2 = [2,4,5,6]
+list3 = [2,6,7,8]
+result = list()
+result.extend(i for i in list1 if i not in (list2+list3) and i not in result)
+result.extend(i for i in list2 if i not in (list1+list3) and i not in result)
+result.extend(i for i in list3 if i not in (list1+list2) and i not in result)",,"[1, 3, 5, 7, 8]","[1, 7, 8]","[1, 2, 4, 7, 8]",error,A,Python,Hard
+"What will be the output of the following Python code?
+
+print('*', ""abcde"".center(6), '*', sep='')",,* abcde *,*abcde *,* abcde*,* abcde *,B,Python,Medium
+"What will be the output of the following Python code?
+
+x = 'abcd'
+for i in range(len(x)):
+print(i)",,error,1 2 3 4,a b c d,0 1 2 3,D,Python,Medium
+"What will be the output of the following Python code?
+
+print(""Hello {0[0]} and {0[1]}"".format(('foo', 'bin')))",,"Hello (‘foo’, ‘bin’) and (‘foo’, ‘bin’)",Error,Hello foo and bin,None of the mentioned,C,Python,Easy
+ The process of pickling in Python includes ____________,,conversion of a Python object hierarchy into byte stream,conversion of a datatable into a list,conversion of a byte stream into Python object hierarchy,conversion of a list into a datatable,A,Python,Hard
+"What will be the output of the following Python code?
+
+def foo():
+  try:
+    return 1
+  finally:
+    return 2
+
+k = foo()
+print(k)",,"error, there is more than one return statement in a single try-finally block",3,2,1,C,Python,Medium
+"What error will occur when you execute the following code?
+
+MANGO = APPLE",,NameError,SyntaxError,TypeError,ValueError,A,Python,Medium
+ What is the order of namespaces in which Python looks for an identifier?,,"Python first searches the built-in namespace, then the global namespace and finally the local namespace","Python first searches the built-in namespace, then the local namespace and finally the global namespace","Python first searches the local namespace, then the global namespace and finally the built-in namespace","Python first searches the global namespace, then the local namespace and finally the built-in namespace",C,Python,Medium
+Can you use the try! keyword to handle errors in Swift?,,"Yes, the try! keyword can be used to handle errors and return an optional value","No, the try! keyword cannot be used to handle errors","Yes, the try! keyword can be used to handle errors and return a non-optional value",It depends on the error type,C,Swift,Hard
